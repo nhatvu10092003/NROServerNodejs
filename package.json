@@ -1,0 +1,38 @@
+{
+  "name": "nro-server-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ngoc Rong Online game server by NVStudio. Node.js ES Module.",
+  "keywords": [
+    "nro",
+    "ngoc-rong-online",
+    "game-server",
+    "nodejs"
+  ],
+  "homepage": "https://github.com/nhatvu10092003/NROServerNodejs#readme",
+  "bugs": {
+    "url": "https://github.com/nhatvu10092003/NROServerNodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhatvu10092003/NROServerNodejs.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Nhat Vu <nhatvu10092003@gmail.com>",
+  "type": "module",
+  "main": "Src/Index.js",
+  "scripts": {
+    "start": "node Src/Index.js",
+    "dev": "node --watch Src/Index.js",
+    "convert-sql": "node Tools/convertSqlToJson.mjs",
+    "test": "node --test Test/",
+    "test:client": "node Tools/testClient.mjs",
+    "test:mysql": "node Tools/checkMysqlConnection.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,850 @@
+[
+ {
+  "id": 0,
+  "NAME": "Tấn công+#"
+ },
+ {
+  "id": 1,
+  "NAME": "Thời gian sử dụng # phút"
+ },
+ {
+  "id": 2,
+  "NAME": "HP, KI+#000"
+ },
+ {
+  "id": 3,
+  "NAME": "Vô hiệu và biến #% sát thương chưởng thành KI"
+ },
+ {
+  "id": 4,
+  "NAME": "Hồi phục #% KI khi bị đánh"
+ },
+ {
+  "id": 5,
+  "NAME": "+#% sức đánh chí mạng"
+ },
+ {
+  "id": 6,
+  "NAME": "HP+#"
+ },
+ {
+  "id": 7,
+  "NAME": "KI+#"
+ },
+ {
+  "id": 8,
+  "NAME": "Hút #% HP, KI xung quanh mỗi 5 giây"
+ },
+ {
+  "id": 9,
+  "NAME": "Hiệu lực trong # phút"
+ },
+ {
+  "id": 10,
+  "NAME": "Chính xác: +#"
+ },
+ {
+  "id": 11,
+  "NAME": "Công đức +#"
+ },
+ {
+  "id": 12,
+  "NAME": "Số lần sử dụng còn lại +#"
+ },
+ {
+  "id": 13,
+  "NAME": "Số yêu quái đã hạ +#"
+ },
+ {
+  "id": 14,
+  "NAME": "Chí mạng+#%"
+ },
+ {
+  "id": 15,
+  "NAME": "Phản đòn cận chiến+#"
+ },
+ {
+  "id": 16,
+  "NAME": "Tốc độ di chuyển+#%"
+ },
+ {
+  "id": 17,
+  "NAME": "Né đòn: +#"
+ },
+ {
+  "id": 18,
+  "NAME": "Chính xác: +#%"
+ },
+ {
+  "id": 19,
+  "NAME": "Tấn công+#% khi đánh quái"
+ },
+ {
+  "id": 20,
+  "NAME": "PIN #"
+ },
+ {
+  "id": 21,
+  "NAME": "Yêu cầu sức mạnh # tỉ"
+ },
+ {
+  "id": 22,
+  "NAME": "HP+#K"
+ },
+ {
+  "id": 23,
+  "NAME": "KI+#K"
+ },
+ {
+  "id": 24,
+  "NAME": "Làm tăng trọng lực, gây chậm mọi người xung quanh"
+ },
+ {
+  "id": 25,
+  "NAME": "Tàng hình mỗi 5 giây"
+ },
+ {
+  "id": 26,
+  "NAME": "Hóa đá mọi người xung quanh mỗi 30 giây"
+ },
+ {
+  "id": 27,
+  "NAME": "+# HP/30s"
+ },
+ {
+  "id": 28,
+  "NAME": "+# KI/30s"
+ },
+ {
+  "id": 29,
+  "NAME": "Biến Sôcôla mọi người xung quanh mỗi 30 giây"
+ },
+ {
+  "id": 30,
+  "NAME": "Không thể giao dịch"
+ },
+ {
+  "id": 31,
+  "NAME": "Số lượng #"
+ },
+ {
+  "id": 32,
+  "NAME": "Không bị hóa Xương"
+ },
+ {
+  "id": 33,
+  "NAME": "Dịch chuyển tức thời"
+ },
+ {
+  "id": 34,
+  "NAME": "Tinh ấn"
+ },
+ {
+  "id": 35,
+  "NAME": "Nguyệt ấn"
+ },
+ {
+  "id": 36,
+  "NAME": "Nhật ấn"
+ },
+ {
+  "id": 37,
+  "NAME": "Số lần đã ký gửi #"
+ },
+ {
+  "id": 38,
+  "NAME": "Chỉ có tác dụng khi hợp thể"
+ },
+ {
+  "id": 39,
+  "NAME": "<Cập nhật bản mới để xem>"
+ },
+ {
+  "id": 40,
+  "NAME": "Siêu cải trang # đá ngũ sắc"
+ },
+ {
+  "id": 41,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 42,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 43,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 44,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 45,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 46,
+  "NAME": "(+16)"
+ },
+ {
+  "id": 47,
+  "NAME": "Giáp+#"
+ },
+ {
+  "id": 48,
+  "NAME": "HP, KI+#"
+ },
+ {
+  "id": 49,
+  "NAME": "Tấn công+#%"
+ },
+ {
+  "id": 50,
+  "NAME": "Sức đánh+#%"
+ },
+ {
+  "id": 51,
+  "NAME": "Sôn Gô Ku ss#"
+ },
+ {
+  "id": 52,
+  "NAME": "Ca Đic siêu ss#"
+ },
+ {
+  "id": 53,
+  "NAME": "Broly"
+ },
+ {
+  "id": 54,
+  "NAME": "Mr. Santa"
+ },
+ {
+  "id": 55,
+  "NAME": "Broly ss#"
+ },
+ {
+  "id": 56,
+  "NAME": "Ca Lích"
+ },
+ {
+  "id": 57,
+  "NAME": "Thên Xin Hăng"
+ },
+ {
+  "id": 58,
+  "NAME": "Pic"
+ },
+ {
+  "id": 59,
+  "NAME": "Siêu na mếc #"
+ },
+ {
+  "id": 60,
+  "NAME": "Sôn Gô Tên"
+ },
+ {
+  "id": 61,
+  "NAME": "Sôn Gô Ku"
+ },
+ {
+  "id": 62,
+  "NAME": "Phục hồi thể lực #%"
+ },
+ {
+  "id": 63,
+  "NAME": "Còn lại # ngày"
+ },
+ {
+  "id": 64,
+  "NAME": "Còn lại # giờ"
+ },
+ {
+  "id": 65,
+  "NAME": "Còn lại # phút"
+ },
+ {
+  "id": 66,
+  "NAME": "Chưa có"
+ },
+ {
+  "id": 67,
+  "NAME": "Dùng nâng cấp găng tay"
+ },
+ {
+  "id": 68,
+  "NAME": "Dùng để nâng cấp áo"
+ },
+ {
+  "id": 69,
+  "NAME": "Dùng để nâng cấp quần"
+ },
+ {
+  "id": 70,
+  "NAME": "Dùng để nâng cấp giày"
+ },
+ {
+  "id": 71,
+  "NAME": "Dùng để nâng cấp rađa"
+ },
+ {
+  "id": 72,
+  "NAME": "Cấp #"
+ },
+ {
+  "id": 73,
+  "NAME": ""
+ },
+ {
+  "id": 74,
+  "NAME": "Dùng để ép thành đá"
+ },
+ {
+  "id": 75,
+  "NAME": "Dùng để làm phép"
+ },
+ {
+  "id": 76,
+  "NAME": "Vip"
+ },
+ {
+  "id": 77,
+  "NAME": "HP+#%"
+ },
+ {
+  "id": 78,
+  "NAME": "Sức hủy diệt+#%"
+ },
+ {
+  "id": 79,
+  "NAME": "Đệ tử #% sức đánh"
+ },
+ {
+  "id": 80,
+  "NAME": "HP+#%/30s"
+ },
+ {
+  "id": 81,
+  "NAME": "KI+#%/30s"
+ },
+ {
+  "id": 82,
+  "NAME": "Không bị quái chủ động đánh và giảm 20% sát thương khi bị đánh"
+ },
+ {
+  "id": 83,
+  "NAME": "Tăng 20% sức mạnh và tiềm năng nhận được khi đánh quái"
+ },
+ {
+  "id": 84,
+  "NAME": "Dùng để bay không tốn KI"
+ },
+ {
+  "id": 85,
+  "NAME": "Dùng để bay và phục hồi KI"
+ },
+ {
+  "id": 86,
+  "NAME": "Ký gửi vàng"
+ },
+ {
+  "id": 87,
+  "NAME": "Ký gửi ngọc"
+ },
+ {
+  "id": 88,
+  "NAME": "Cộng #% exp khi đánh quái"
+ },
+ {
+  "id": 89,
+  "NAME": "Dùng để bay và phục hồi HP, KI"
+ },
+ {
+  "id": 90,
+  "NAME": "Tặng cho người khác (bỏ ra đất) sẽ được nhận may mắn"
+ },
+ {
+  "id": 91,
+  "NAME": "Mở ra để nhận may mắn"
+ },
+ {
+  "id": 92,
+  "NAME": "Chúc tết bang hội và mọi người kèm theo pháo hoa"
+ },
+ {
+  "id": 93,
+  "NAME": "HSD # ngày"
+ },
+ {
+  "id": 94,
+  "NAME": "Giáp #%"
+ },
+ {
+  "id": 95,
+  "NAME": "Biến #% tấn công thành HP"
+ },
+ {
+  "id": 96,
+  "NAME": "Biến #% tấn công thành KI"
+ },
+ {
+  "id": 97,
+  "NAME": "Phản #% sát thương"
+ },
+ {
+  "id": 98,
+  "NAME": "Xuyên giáp #% chưởng"
+ },
+ {
+  "id": 99,
+  "NAME": "Xuyên giáp #% cận chiến"
+ },
+ {
+  "id": 100,
+  "NAME": "+#% vàng từ quái"
+ },
+ {
+  "id": 101,
+  "NAME": "+#% TN,SM"
+ },
+ {
+  "id": 102,
+  "NAME": "# Sao Pha Lê"
+ },
+ {
+  "id": 103,
+  "NAME": "KI +#%"
+ },
+ {
+  "id": 104,
+  "NAME": "Biến #% tấn công quái thành HP"
+ },
+ {
+  "id": 105,
+  "NAME": "Vô hình khi không đánh quái và boss"
+ },
+ {
+  "id": 106,
+  "NAME": "Không ảnh hưởng bởi cái lạnh"
+ },
+ {
+  "id": 107,
+  "NAME": "# Sao Pha Lê (Chưa ép)"
+ },
+ {
+  "id": 108,
+  "NAME": "#% Né đòn"
+ },
+ {
+  "id": 109,
+  "NAME": "Hôi, giảm #% HP"
+ },
+ {
+  "id": 110,
+  "NAME": "Dò pha lê"
+ },
+ {
+  "id": 111,
+  "NAME": "Phân tâm"
+ },
+ {
+  "id": 112,
+  "NAME": "Giảm #% khi mua Avatar hoặc Cải trang"
+ },
+ {
+  "id": 113,
+  "NAME": "Ném cho Sói Hẹc Quyn"
+ },
+ {
+  "id": 114,
+  "NAME": "+#% TĐ chạy"
+ },
+ {
+  "id": 115,
+  "NAME": "Biến cà rốt"
+ },
+ {
+  "id": 116,
+  "NAME": "Kháng TDHS"
+ },
+ {
+  "id": 117,
+  "NAME": "Đẹp +#% SĐ cho mình và người xung quanh"
+ },
+ {
+  "id": 118,
+  "NAME": "Tới ngay mục tiêu và gây choáng trong # mili giây"
+ },
+ {
+  "id": 119,
+  "NAME": "Gây mù xung quanh trong # giây"
+ },
+ {
+  "id": 120,
+  "NAME": "Ra đòn sau # giây"
+ },
+ {
+  "id": 121,
+  "NAME": "Ru ngủ trong # giây"
+ },
+ {
+  "id": 122,
+  "NAME": "Bảo vệ trong # giây"
+ },
+ {
+  "id": 123,
+  "NAME": "Trói gô mục tiêu trong # giây"
+ },
+ {
+  "id": 124,
+  "NAME": "Tỉnh giấc bị yếu đi -#% sức đánh trong 10 giây"
+ },
+ {
+  "id": 125,
+  "NAME": "Tăng và hồi phục #% HP tạm thời cho mình và xung quanh trong 30 giây"
+ },
+ {
+  "id": 126,
+  "NAME": "Biến sôcôla làm yếu đi -#% sức đánh trong 30 giây"
+ },
+ {
+  "id": 127,
+  "NAME": "Set Thên Xin Hăng"
+ },
+ {
+  "id": 128,
+  "NAME": "Set Kaioken"
+ },
+ {
+  "id": 129,
+  "NAME": "Set Sôngôku"
+ },
+ {
+  "id": 130,
+  "NAME": "Set Picolo"
+ },
+ {
+  "id": 131,
+  "NAME": "Set Ốc tiêu"
+ },
+ {
+  "id": 132,
+  "NAME": "Set Pikkoro Daimao"
+ },
+ {
+  "id": 133,
+  "NAME": "Set Kakarot"
+ },
+ {
+  "id": 134,
+  "NAME": "Set Ca Đíc"
+ },
+ {
+  "id": 135,
+  "NAME": "Set Nappa"
+ },
+ {
+  "id": 136,
+  "NAME": "$(5 món +100% sát thương đấm Galick)"
+ },
+ {
+  "id": 137,
+  "NAME": "$(5 món x5 thời gian hóa khỉ)"
+ },
+ {
+  "id": 138,
+  "NAME": "$(5 món +80% HP)"
+ },
+ {
+  "id": 139,
+  "NAME": "$(5 món x2 thời gian chói mắt)"
+ },
+ {
+  "id": 140,
+  "NAME": "$(5 món +100% sát thương Kaioken)"
+ },
+ {
+  "id": 141,
+  "NAME": "$(5 món 100% sát thương Kamejoko)"
+ },
+ {
+  "id": 142,
+  "NAME": "$(5 món +100% KI)"
+ },
+ {
+  "id": 143,
+  "NAME": "$(5 món 100% sát thương Liên hoàn)"
+ },
+ {
+  "id": 144,
+  "NAME": "$(5 món +200% sát thương Đẻ Trứng)"
+ },
+ {
+  "id": 145,
+  "NAME": "$(Ở gần 1 CT Dr Slum khác loại +20% sức đánh +66% tốc độ chạy)"
+ },
+ {
+  "id": 146,
+  "NAME": "$(Ở gần 2 CT Dr Slum khác loại +30% sức đánh +100% tốc độ chạy)"
+ },
+ {
+  "id": 147,
+  "NAME": "+#% sức đánh"
+ },
+ {
+  "id": 148,
+  "NAME": "+#% tốc độ chạy"
+ },
+ {
+  "id": 149,
+  "NAME": "(Chỉ số tăng khi ở gần CT Hải Tặc khác loại)"
+ },
+ {
+  "id": 150,
+  "NAME": "(Chỉ số tăng khi ở gần Android Sát Thủ khác loại)"
+ },
+ {
+  "id": 151,
+  "NAME": "$(Ở gần 1 CT nhóm Piláp khác loại +20% sức đánh +66% tốc độ chạy)"
+ },
+ {
+  "id": 152,
+  "NAME": "$(Ở gần 2 CT nhóm Piláp khác loại +30% sức đánh +100% tốc độ chạy)"
+ },
+ {
+  "id": 153,
+  "NAME": "#% tỉ lệ phát nổ sau khi chết"
+ },
+ {
+  "id": 154,
+  "NAME": "Không thể bán lại cho người khác"
+ },
+ {
+  "id": 155,
+  "NAME": "Giảm 50% sức đánh, HP, KI và +#% SM, TN, vàng từ quái"
+ },
+ {
+  "id": 156,
+  "NAME": "Cộng dồn 1% sức đánh khi chỉ dùng chiêu đấm, tối đa #%"
+ },
+ {
+  "id": 157,
+  "NAME": "Giảm #% mọi sát thương khi KI dưới 20%"
+ },
+ {
+  "id": 158,
+  "NAME": "Khi ở trần và không đeo cải trang sẽ có cơ hội tìm thấy vật phẩm sự kiện"
+ },
+ {
+  "id": 159,
+  "NAME": "x# sức đánh đòn chưởng cơ bản mỗi phút"
+ },
+ {
+  "id": 160,
+  "NAME": "+#% TN, SM cho đệ tử khi sư phụ mặc cải trang này"
+ },
+ {
+  "id": 161,
+  "NAME": "Thêm # ngọc mỗi ngày khi đánh quái."
+ },
+ {
+  "id": 162,
+  "NAME": "Cute hồi #% KI/s bản thân và xung quanh"
+ },
+ {
+  "id": 163,
+  "NAME": "Biến người xung quanh thành Bí Ngô"
+ },
+ {
+  "id": 164,
+  "NAME": "Đổi bằng # điểm sự kiện"
+ },
+ {
+  "id": 165,
+  "NAME": "Cơ hội ra đòn +#% sát thương lửa khi cận chiến quái"
+ },
+ {
+  "id": 166,
+  "NAME": "Ngầu +#% sức đánh lên quái khi bay với Cải Trang Tàu Pảy Pảy"
+ },
+ {
+  "id": 167,
+  "NAME": "Tạo không khí lạnh"
+ },
+ {
+  "id": 168,
+  "NAME": "Hấp thụ sức mạnh rồi bộc phá"
+ },
+ {
+  "id": 169,
+  "NAME": "Cơ hội hạ độc đối thủ"
+ },
+ {
+  "id": 170,
+  "NAME": "Ngầu +#% sức đánh lên quái khi bay với Cải Trang nhà Fide"
+ },
+ {
+  "id": 171,
+  "NAME": "Số lượng #K"
+ },
+ {
+  "id": 172,
+  "NAME": "#"
+ },
+ {
+  "id": 173,
+  "NAME": "Phục hồi #% HP và KI cho đồng đội"
+ },
+ {
+  "id": 174,
+  "NAME": "Sự kiện năm #"
+ },
+ {
+  "id": 175,
+  "NAME": "Giảm #% thời gian bị mù"
+ },
+ {
+  "id": 176,
+  "NAME": "$(Ở gần đủ 5 loại +20% sức đánh +50% tốc độ chạy)"
+ },
+ {
+  "id": 177,
+  "NAME": "$(Tối đa +2% tất cả khi ở gần Mabư mập)"
+ },
+ {
+  "id": 178,
+  "NAME": "KI+#%/10s"
+ },
+ {
+  "id": 179,
+  "NAME": "+2% sức đánh, tối đa 10% khi ở gần Cải Trang tộc Demons Frost"
+ },
+ {
+  "id": 180,
+  "NAME": "+#% sức đánh khi ở gần Cải Trang Black Gohan Rose"
+ },
+ {
+  "id": 181,
+  "NAME": "Dịch chuyển tức thời +#% sát thương"
+ },
+ {
+  "id": 182,
+  "NAME": "+#% sát thương đệ từ trứng"
+ },
+ {
+  "id": 183,
+  "NAME": "Giảm #% thời gian hồi Khiên"
+ },
+ {
+  "id": 184,
+  "NAME": "+#% sức đánh, tối đa 10% khi ở gần Gohan xanh, Poc đỏ, Arale búp bê"
+ },
+ {
+  "id": 185,
+  "NAME": "+# giờ sử dụng"
+ },
+ {
+  "id": 186,
+  "NAME": "Biến mọi người xung quanh thành kẹo mỗi 30 giây"
+ },
+ {
+  "id": 187,
+  "NAME": "Giảm # giây thời gian bị mù"
+ },
+ {
+  "id": 188,
+  "NAME": "Option"
+ },
+ {
+  "id": 189,
+  "NAME": "Option1"
+ },
+ {
+  "id": 190,
+  "NAME": "Option2"
+ },
+ {
+  "id": 191,
+  "NAME": "Option3"
+ },
+ {
+  "id": 192,
+  "NAME": "SET KID"
+ },
+ {
+  "id": 193,
+  "NAME": "$(Tăng 10%HP,KI và 20% sức đánh chí mạng khi mặc 2 món KID)"
+ },
+ {
+  "id": 194,
+  "NAME": "Pet Follow"
+ },
+ {
+  "id": 195,
+  "NAME": "Option5"
+ },
+ {
+  "id": 196,
+  "NAME": "Option6"
+ },
+ {
+  "id": 197,
+  "NAME": "Option1"
+ },
+ {
+  "id": 198,
+  "NAME": "Option1"
+ },
+ {
+  "id": 199,
+  "NAME": "Option1"
+ },
+ {
+  "id": 200,
+  "NAME": "Option1"
+ },
+ {
+  "id": 201,
+  "NAME": "Option1"
+ },
+ {
+  "id": 202,
+  "NAME": "Option1"
+ },
+ {
+  "id": 203,
+  "NAME": "Option1"
+ },
+ {
+  "id": 204,
+  "NAME": "Option1"
+ },
+ {
+  "id": 205,
+  "NAME": "Option1"
+ },
+ {
+  "id": 206,
+  "NAME": ""
+ },
+ {
+  "id": 207,
+  "NAME": "Cải Trang Sự Kiện"
+ },
+ {
+  "id": 208,
+  "NAME": "Đồ rơi từ Quái"
+ },
+ {
+  "id": 209,
+  "NAME": "Đồ rơi từ Boss"
+ },
+ {
+  "id": 210,
+  "NAME": "Thẻ ADK"
+ },
+ {
+  "id": 211,
+  "NAME": "KID cute"
+ }
+]

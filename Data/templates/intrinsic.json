@@ -1,0 +1,272 @@
+[
+ {
+  "id": 0,
+  "NAME": "Chưa kích hoạt nội tại\nBấm vào để xem chi tiết",
+  "param_from_1": 0,
+  "param_to_1": 0,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5223,
+  "gender": 3
+ },
+ {
+  "id": 1,
+  "NAME": "Chiêu đấm Dragon +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 0
+ },
+ {
+  "id": 2,
+  "NAME": "Chiêu Kamejoko +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 0
+ },
+ {
+  "id": 3,
+  "NAME": "Thái Dương Hạ San +p0% đến p1% tốc độ -p2% đến p3% KI",
+  "param_from_1": 10,
+  "param_to_1": 35,
+  "param_from_2": 10,
+  "param_to_2": 35,
+  "icon": 5222,
+  "gender": 0
+ },
+ {
+  "id": 4,
+  "NAME": "Quả cầu kênh khi +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 55,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 0
+ },
+ {
+  "id": 5,
+  "NAME": "Khiên năng lượng +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 55,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 0
+ },
+ {
+  "id": 6,
+  "NAME": "Dịch chuyển tức thời +p0% đến p1% sát thương đòn kế",
+  "param_from_1": 25,
+  "param_to_1": 125,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 568,
+  "gender": 0
+ },
+ {
+  "id": 7,
+  "NAME": "Thôi miên +p0% đến p1% sát thương đòn kế",
+  "param_from_1": 50,
+  "param_to_1": 135,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 568,
+  "gender": 0
+ },
+ {
+  "id": 8,
+  "NAME": "Chiêu đấm Demon +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 1
+ },
+ {
+  "id": 9,
+  "NAME": "Chiêu Masenko +p0% đến p1% sát thương",
+  "param_from_1": 2,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 1
+ },
+ {
+  "id": 10,
+  "NAME": "Trị thương +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 65,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 1
+ },
+ {
+  "id": 11,
+  "NAME": "Makankosappo +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 55,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 1
+ },
+ {
+  "id": 12,
+  "NAME": "Đẻ trứng +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 65,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 1
+ },
+ {
+  "id": 13,
+  "NAME": "Liên hoàn +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 1
+ },
+ {
+  "id": 14,
+  "NAME": "Biến Sôcôla +p0% đến p1% sát thương đòn kế",
+  "param_from_1": 50,
+  "param_to_1": 135,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 568,
+  "gender": 1
+ },
+ {
+  "id": 15,
+  "NAME": "Khiên năng lượng +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 55,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 1
+ },
+ {
+  "id": 16,
+  "NAME": "Chiêu đấm Galick +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 30,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 2
+ },
+ {
+  "id": 17,
+  "NAME": "Chiêu Antomic +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 2
+ },
+ {
+  "id": 18,
+  "NAME": "Biến hình +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 25,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 569,
+  "gender": 2
+ },
+ {
+  "id": 19,
+  "NAME": "Tự phát nổ +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 65,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 2
+ },
+ {
+  "id": 20,
+  "NAME": "Khiên năng lượng +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 55,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 2
+ },
+ {
+  "id": 21,
+  "NAME": "Huýt sáo +p0% đến p1% tốc độ hồi phục",
+  "param_from_1": 15,
+  "param_to_1": 65,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 5222,
+  "gender": 2
+ },
+ {
+  "id": 22,
+  "NAME": "Trói +p0% đến p1% sát thương đòn kế",
+  "param_from_1": 50,
+  "param_to_1": 150,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 568,
+  "gender": 2
+ },
+ {
+  "id": 23,
+  "NAME": "Vàng rơi từ quái +p0% đến p1%",
+  "param_from_1": 25,
+  "param_to_1": 300,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 930,
+  "gender": 3
+ },
+ {
+  "id": 24,
+  "NAME": "Sức mạnh và tiềm năng khi đánh quái +p0% đến p1%",
+  "param_from_1": 5,
+  "param_to_1": 35,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 3783,
+  "gender": 3
+ },
+ {
+  "id": 25,
+  "NAME": "Chí mạng liên tục khi HP dưới p0% đến p1%",
+  "param_from_1": 20,
+  "param_to_1": 45,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 716,
+  "gender": 3
+ },
+ {
+  "id": 26,
+  "NAME": "Kaioken +p0% đến p1% sát thương",
+  "param_from_1": 5,
+  "param_to_1": 30,
+  "param_from_2": 0,
+  "param_to_2": 0,
+  "icon": 716,
+  "gender": 0
+ }
+]

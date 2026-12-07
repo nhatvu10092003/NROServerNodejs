@@ -1,0 +1,533 @@
+[
+ {
+  "id": 0,
+  "NAME": "Tiêu diệt %1 khủng long",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 1,
+  "NAME": "Tiêu diệt %1 lợn lòi",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 2,
+  "NAME": "Tiêu diệt %1 quỷ đất",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 3,
+  "NAME": "Tiêu diệt %1 khủng long mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 4,
+  "NAME": "Tiêu diệt %1 lợn lòi mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 5,
+  "NAME": "Tiêu diệt %1 quỷ đất mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 6,
+  "NAME": "Tiêu diệt %1 thằn lằn bay",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 7,
+  "NAME": "Tiêu diệt %1 phi long",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 8,
+  "NAME": "Tiêu diệt %1 quỷ bay",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 9,
+  "NAME": "Tiêu diệt %1 thằn lằn mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 10,
+  "NAME": "Tiêu diệt %1 phi long mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 11,
+  "NAME": "Tiêu diệt %1 quỷ bay mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 12,
+  "NAME": "Tiêu diệt %1 heo rừng",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 13,
+  "NAME": "Tiêu diệt %1 heo da xanh",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 14,
+  "NAME": "Tiêu diệt %1 heo xayda",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 15,
+  "NAME": "Tiêu diệt %1 ốc mượn hồn",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 16,
+  "NAME": "Tiêu diệt %1 ốc sên",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 17,
+  "NAME": "Tiêu diệt %1 heo xayda mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 18,
+  "NAME": "Tiêu diệt %1 không tặc",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 19,
+  "NAME": "Tiêu diệt %1 quỷ đầu to",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 20,
+  "NAME": "Tiêu diệt %1 quỷ địa ngục",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 21,
+  "NAME": "Tiêu diệt %1 heo rừng mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 22,
+  "NAME": "Tiêu diệt %1 heo xanh mẹ",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 23,
+  "NAME": "Tiêu diệt %1 alien",
+  "max_count_lv1": "1-20",
+  "max_count_lv2": "20-100",
+  "max_count_lv3": "100-500",
+  "max_count_lv4": "500-2000",
+  "max_count_lv5": "2000-5000"
+ },
+ {
+  "id": 24,
+  "NAME": "Tiêu diệt %1 tambourine",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 25,
+  "NAME": "Tiêu diệt %1 drum",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 26,
+  "NAME": "Tiêu diệt %1 akkuman",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 27,
+  "NAME": "Tiêu diệt %1 nappa",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 28,
+  "NAME": "Tiêu diệt %1 soldier",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 29,
+  "NAME": "Tiêu diệt %1 appule",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 30,
+  "NAME": "Tiêu diệt %1 raspberry",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 31,
+  "NAME": "Tiêu diệt %1 thằn lằn xanh",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 32,
+  "NAME": "Tiêu diệt %1 quỷ đầu nhọn",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 33,
+  "NAME": "Tiêu diệt %1 quỷ đầu vàng",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 34,
+  "NAME": "Tiêu diệt %1 quỷ da tím",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 35,
+  "NAME": "Tiêu diệt %1 quỷ già",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 36,
+  "NAME": "Tiêu diệt %1 cá sấu",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 37,
+  "NAME": "Tiêu diệt %1 dơi da xanh",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 38,
+  "NAME": "Tiêu diệt %1 quỷ chim",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 39,
+  "NAME": "Tiêu diệt %1 lính đầu trọc",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 40,
+  "NAME": "Tiêu diệt %1 lính tai dài",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 41,
+  "NAME": "Tiêu diệt %1 lính vũ trụ",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 42,
+  "NAME": "Tiêu diệt %1 khỉ lông đen",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 43,
+  "NAME": "Tiêu diệt %1 khỉ giáp sắt",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 44,
+  "NAME": "Tiêu diệt %1 khỉ lông đỏ",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 45,
+  "NAME": "Tiêu diệt %1 khỉ lông vàng",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 46,
+  "NAME": "Tiêu diệt %1 xên con cấp 1",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 47,
+  "NAME": "Tiêu diệt %1 xên con cấp 2",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 48,
+  "NAME": "Tiêu diệt %1 xên con cấp 3",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 49,
+  "NAME": "Tiêu diệt %1 xên con cấp 4",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 50,
+  "NAME": "Tiêu diệt %1 xên con cấp 5",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 51,
+  "NAME": "Tiêu diệt %1 xên con cấp 6",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 52,
+  "NAME": "Tiêu diệt %1 xên con cấp 7",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 53,
+  "NAME": "Tiêu diệt %1 xên con cấp 8",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 54,
+  "NAME": "Tiêu diệt %1 tai tím",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 55,
+  "NAME": "Tiêu diệt %1 abo",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 56,
+  "NAME": "Tiêu diệt %1 kado",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 57,
+  "NAME": "Tiêu diệt %1 da xanh",
+  "max_count_lv1": "1-5",
+  "max_count_lv2": "5-20",
+  "max_count_lv3": "20-100",
+  "max_count_lv4": "100-500",
+  "max_count_lv5": "500-1000"
+ },
+ {
+  "id": 58,
+  "NAME": "Nhặt %1 vàng",
+  "max_count_lv1": "1000-3000",
+  "max_count_lv2": "3000-20000",
+  "max_count_lv3": "20000-100000",
+  "max_count_lv4": "100000-10000000",
+  "max_count_lv5": "10000000-100000000"
+ }
+]

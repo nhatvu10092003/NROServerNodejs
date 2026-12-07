@@ -1,0 +1,11 @@
+[
+ {
+  "id": 1,
+  "cup": "Ngoại hạng",
+  "time": "11",
+  "gem": 0,
+  "gold": 20000,
+  "min_start": 2,
+  "min_limit": 4
+ }
+]

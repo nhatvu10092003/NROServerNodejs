@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "shop_id": 1,
+  "NAME": "Áo<>Quần"
+ },
+ {
+  "id": 2,
+  "shop_id": 1,
+  "NAME": "Phụ<>kiện"
+ },
+ {
+  "id": 3,
+  "shop_id": 1,
+  "NAME": "Đặc<>biệt"
+ },
+ {
+  "id": 4,
+  "shop_id": 2,
+  "NAME": "Áo<>Quần"
+ },
+ {
+  "id": 5,
+  "shop_id": 2,
+  "NAME": "Phụ<>kiện"
+ },
+ {
+  "id": 6,
+  "shop_id": 2,
+  "NAME": "Đặc<>biệt"
+ },
+ {
+  "id": 7,
+  "shop_id": 3,
+  "NAME": "Áo<>Quần"
+ },
+ {
+  "id": 8,
+  "shop_id": 3,
+  "NAME": "Phụ<>kiện"
+ },
+ {
+  "id": 9,
+  "shop_id": 3,
+  "NAME": "Đặc<>biệt"
+ },
+ {
+  "id": 10,
+  "shop_id": 4,
+  "NAME": "Sách<>Võ"
+ },
+ {
+  "id": 11,
+  "shop_id": 4,
+  "NAME": "Sách<>Chưởng"
+ },
+ {
+  "id": 12,
+  "shop_id": 4,
+  "NAME": "Sách<>Đặc biệt"
+ },
+ {
+  "id": 13,
+  "shop_id": 5,
+  "NAME": "Tiệm<>Hớt tóc"
+ },
+ {
+  "id": 14,
+  "shop_id": 6,
+  "NAME": "Bùa<>1 giờ"
+ },
+ {
+  "id": 15,
+  "shop_id": 7,
+  "NAME": "Bùa<>8 giờ"
+ },
+ {
+  "id": 16,
+  "shop_id": 8,
+  "NAME": "Bùa<>1 tháng"
+ },
+ {
+  "id": 17,
+  "shop_id": 9,
+  "NAME": "Santa<>SHOP"
+ },
+ {
+  "id": 18,
+  "shop_id": 9,
+  "NAME": "Santa<>Phụ Kiện"
+ },
+ {
+  "id": 19,
+  "shop_id": 4,
+  "NAME": "Phụ<>Kiện"
+ },
+ {
+  "id": 20,
+  "shop_id": 10,
+  "NAME": "Cửa<>Hàng"
+ },
+ {
+  "id": 21,
+  "shop_id": 11,
+  "NAME": "Trái Đất"
+ },
+ {
+  "id": 22,
+  "shop_id": 11,
+  "NAME": "Xayda"
+ },
+ {
+  "id": 23,
+  "shop_id": 11,
+  "NAME": "Namec"
+ },
+ {
+  "id": 29,
+  "shop_id": 12,
+  "NAME": "Cửa hàng<>Ruby"
+ },
+ {
+  "id": 30,
+  "shop_id": 13,
+  "NAME": "Cửa hàng<>EVENT"
+ },
+ {
+  "id": 31,
+  "shop_id": -1,
+  "NAME": "Cửa hàng<>Bumma"
+ },
+ {
+  "id": 32,
+  "shop_id": 16,
+  "NAME": "Đậu<>Thần"
+ },
+ {
+  "id": 33,
+  "shop_id": 15,
+  "NAME": "SHOP<>Whis"
+ },
+ {
+  "id": 34,
+  "shop_id": 17,
+  "NAME": "Phụ<>Kiện"
+ },
+ {
+  "id": 35,
+  "shop_id": 24,
+  "NAME": "Cửa<>Hàng"
+ },
+ {
+  "id": 36,
+  "shop_id": 19,
+  "NAME": "Cửa hàng<>Sự kiện"
+ },
+ {
+  "id": 37,
+  "shop_id": -1,
+  "NAME": "Cửa hàng<>Tân Thủ"
+ },
+ {
+  "id": 38,
+  "shop_id": -1,
+  "NAME": "Cửa hàng<>Hỗ Trợ"
+ },
+ {
+  "id": 40,
+  "shop_id": 24,
+  "NAME": "Đặt<>Biệt"
+ },
+ {
+  "id": 41,
+  "shop_id": 18,
+  "NAME": "Cửa hàng<>Hồng Đào"
+ },
+ {
+  "id": 42,
+  "shop_id": 23,
+  "NAME": "Trang<>Bị"
+ },
+ {
+  "id": 43,
+  "shop_id": 23,
+  "NAME": "Cải<>Trang"
+ },
+ {
+  "id": 44,
+  "shop_id": 23,
+  "NAME": "Hỗ<>Trợ"
+ },
+ {
+  "id": 45,
+  "shop_id": 24,
+  "NAME": "Cải<>trang"
+ },
+ {
+  "id": 46,
+  "shop_id": 25,
+  "NAME": "Cửa hàng<>Thú cưng"
+ },
+ {
+  "id": 47,
+  "shop_id": 24,
+  "NAME": "Đeo lưng"
+ },
+ {
+  "id": 48,
+  "shop_id": 26,
+  "NAME": "Trái Đất"
+ },
+ {
+  "id": 49,
+  "shop_id": 26,
+  "NAME": "Xayda"
+ },
+ {
+  "id": 50,
+  "shop_id": 26,
+  "NAME": "Namec"
+ },
+ {
+  "id": 51,
+  "shop_id": 27,
+  "NAME": "Thường"
+ },
+ {
+  "id": 52,
+  "shop_id": 28,
+  "NAME": "Vip"
+ }
+]

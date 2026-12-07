@@ -1,0 +1,114 @@
+[
+ {
+  "id": 0,
+  "info1": "Gia nhập Vệ Binh",
+  "info2": "Đạt cấp Vệ Binh",
+  "count_purpose": 340000,
+  "gem": 10
+ },
+ {
+  "id": 1,
+  "info1": "Sức mạnh siêu cấp",
+  "info2": "Đạt cấp %1",
+  "count_purpose": 1500000,
+  "gem": 10
+ },
+ {
+  "id": 2,
+  "info1": "Nông dân chăm chỉ",
+  "info2": "Cây đậu thần đạt cấp 5",
+  "count_purpose": 5,
+  "gem": 20
+ },
+ {
+  "id": 3,
+  "info1": "Trăm trận trăm thắng",
+  "info2": "Thắng 100 người khác nhau",
+  "count_purpose": 100,
+  "gem": 20
+ },
+ {
+  "id": 4,
+  "info1": "Nội công cao cường",
+  "info2": "Chưởng 2.000 phát",
+  "count_purpose": 2000,
+  "gem": 10
+ },
+ {
+  "id": 5,
+  "info1": "Khinh công thành thạo",
+  "info2": "Bay 20.000 mét ",
+  "count_purpose": 20000,
+  "gem": 10
+ },
+ {
+  "id": 6,
+  "info1": "Thợ săn thiện xạ",
+  "info2": "Hạ 1.000 quái trên không",
+  "count_purpose": 1000,
+  "gem": 10
+ },
+ {
+  "id": 7,
+  "info1": "Tập luyện bài bản",
+  "info2": "Hạ 1.000 người rơm",
+  "count_purpose": 1000,
+  "gem": 10
+ },
+ {
+  "id": 8,
+  "info1": "Hoạt động chăm chỉ",
+  "info2": "Chơi hơn 120 giờ",
+  "count_purpose": 120,
+  "gem": 20
+ },
+ {
+  "id": 9,
+  "info1": "Hỗ trợ đồng đội",
+  "info2": "Cho 10.000 đậu thần",
+  "count_purpose": 10000,
+  "gem": 50
+ },
+ {
+  "id": 10,
+  "info1": "Trùm nhặt ve chai",
+  "info2": "Bán cho %2 200 món đồ",
+  "count_purpose": 200,
+  "gem": 10
+ },
+ {
+  "id": 11,
+  "info1": "Lần đầu nạp ngọc",
+  "info2": "Nạp ít nhất 150k VNĐ",
+  "count_purpose": 150000,
+  "gem": 50
+ },
+ {
+  "id": 12,
+  "info1": "Đánh bại siêu quái",
+  "info2": "Hạ 100 siêu quái",
+  "count_purpose": 100,
+  "gem": 10
+ },
+ {
+  "id": 13,
+  "info1": "Thánh hồi sinh",
+  "info2": "Hồi sinh tại chỗ 200 lần",
+  "count_purpose": 200,
+  "gem": 50
+ },
+ {
+  "id": 14,
+  "info1": "Kỹ năng thành thạo",
+  "info2": "Dùng chiêu đặt biệt 1000 lần",
+  "count_purpose": 1000,
+  "gem": 20
+ },
+ {
+  "id": 15,
+  "info1": "Trùm nhặt ngọc",
+  "info2": "Nhặt 1000 ngọc",
+  "count_purpose": 1000,
+  "gem": 20
+ }
+]

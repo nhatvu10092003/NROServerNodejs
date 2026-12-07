@@ -1,0 +1,954 @@
+[
+ {
+  "id": 0,
+  "icon_data": "1017, 1018",
+  "NAME": "Cờ xám",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1027
+ },
+ {
+  "id": 1,
+  "icon_data": "1015, 1016",
+  "NAME": "Cờ đen",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1026
+ },
+ {
+  "id": 2,
+  "icon_data": "1001, 1002",
+  "NAME": "Cờ xanh lá",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1033
+ },
+ {
+  "id": 3,
+  "icon_data": "1003, 1004",
+  "NAME": "Cờ xanh biển",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1032
+ },
+ {
+  "id": 4,
+  "icon_data": "1011, 1012",
+  "NAME": "Cờ hồng",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1028
+ },
+ {
+  "id": 5,
+  "icon_data": "1009, 1010",
+  "NAME": "Cờ cam",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1029
+ },
+ {
+  "id": 6,
+  "icon_data": "1005, 1006",
+  "NAME": "Cờ vàng",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1031
+ },
+ {
+  "id": 7,
+  "icon_data": "1007, 1008",
+  "NAME": "Cờ tím",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1030
+ },
+ {
+  "id": 8,
+  "icon_data": "1013, 1014",
+  "NAME": "Cờ xanh dạ",
+  "gold": 10000,
+  "gem": -1,
+  "icon_id": 1025
+ },
+ {
+  "id": 9,
+  "icon_data": "987, 988",
+  "NAME": "Cờ đỏ",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1034
+ },
+ {
+  "id": 10,
+  "icon_data": "1045, 1046",
+  "NAME": "Khăn xanh lá",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1063
+ },
+ {
+  "id": 11,
+  "icon_data": "1047, 1048",
+  "NAME": "Khăn xanh dương",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1064
+ },
+ {
+  "id": 12,
+  "icon_data": "1049, 1050",
+  "NAME": "Khăn vàng",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1065
+ },
+ {
+  "id": 13,
+  "icon_data": "1051, 1052",
+  "NAME": "Khăn tím",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1066
+ },
+ {
+  "id": 14,
+  "icon_data": "1053, 1054",
+  "NAME": "Khăn nâu",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1067
+ },
+ {
+  "id": 15,
+  "icon_data": "1059, 1060",
+  "NAME": "Khăn xám",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1070
+ },
+ {
+  "id": 16,
+  "icon_data": "1061, 1062",
+  "NAME": "Khăn đỏ",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1072
+ },
+ {
+  "id": 17,
+  "icon_data": "1055, 1056",
+  "NAME": "Khăn hồng",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1068
+ },
+ {
+  "id": 18,
+  "icon_data": "1057, 1058",
+  "NAME": "Khăn xanh dạ",
+  "gold": 50000,
+  "gem": -1,
+  "icon_id": 1069
+ },
+ {
+  "id": 19,
+  "icon_data": "1024",
+  "NAME": "Ba lô",
+  "gold": -1,
+  "gem": 200,
+  "icon_id": 1038
+ },
+ {
+  "id": 20,
+  "icon_data": "995",
+  "NAME": "Đao",
+  "gold": -1,
+  "gem": 500,
+  "icon_id": 1044
+ },
+ {
+  "id": 21,
+  "icon_data": "999",
+  "NAME": "Gậy",
+  "gold": -1,
+  "gem": 400,
+  "icon_id": 1039
+ },
+ {
+  "id": 22,
+  "icon_data": "1000",
+  "NAME": "Mai rùa",
+  "gold": -1,
+  "gem": 300,
+  "icon_id": 1035
+ },
+ {
+  "id": 23,
+  "icon_data": "996",
+  "NAME": "Giỏ bơ",
+  "gold": 100000,
+  "gem": -1,
+  "icon_id": 1043
+ },
+ {
+  "id": 24,
+  "icon_data": "998",
+  "NAME": "Giỏ dưa hấu",
+  "gold": 100000,
+  "gem": -1,
+  "icon_id": 1040
+ },
+ {
+  "id": 25,
+  "icon_data": "989",
+  "NAME": "Giỏ củ cải trắng",
+  "gold": 100000,
+  "gem": -1,
+  "icon_id": 1036
+ },
+ {
+  "id": 26,
+  "icon_data": "990",
+  "NAME": "Giỏ cà rốt",
+  "gold": 100000,
+  "gem": -1,
+  "icon_id": 1037
+ },
+ {
+  "id": 27,
+  "icon_data": "997",
+  "NAME": "Giỏ chuối",
+  "gold": 100000,
+  "gem": -1,
+  "icon_id": 1042
+ },
+ {
+  "id": 28,
+  "icon_data": "736",
+  "NAME": "Em bé",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 736
+ },
+ {
+  "id": 29,
+  "icon_data": "1073, 1074",
+  "NAME": "Gậy phép",
+  "gold": -1,
+  "gem": 600,
+  "icon_id": 1084
+ },
+ {
+  "id": 30,
+  "icon_data": "2287",
+  "NAME": "Viên ngọc Namếc",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 2287
+ },
+ {
+  "id": 31,
+  "icon_data": "2322",
+  "NAME": "Viên ngọc sao đen",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 2322
+ },
+ {
+  "id": 32,
+  "icon_data": "4033, 4084",
+  "NAME": "Lồng đèn Ông Sao",
+  "gold": -1,
+  "gem": 50,
+  "icon_id": 4124
+ },
+ {
+  "id": 33,
+  "icon_data": "4034, 4035",
+  "NAME": "Lồng đèn Cá chép",
+  "gold": -1,
+  "gem": 50,
+  "icon_id": 4122
+ },
+ {
+  "id": 34,
+  "icon_data": "4036, 4037",
+  "NAME": "Lồng đèn Kéo Quân",
+  "gold": -1,
+  "gem": 50,
+  "icon_id": 4121
+ },
+ {
+  "id": 35,
+  "icon_data": "4038, 4039",
+  "NAME": "Lồng đèn Ông trăng",
+  "gold": -1,
+  "gem": 50,
+  "icon_id": 4123
+ },
+ {
+  "id": 36,
+  "icon_data": "4040, 4041",
+  "NAME": "Lồng đèn Hội An",
+  "gold": -1,
+  "gem": 50,
+  "icon_id": 4120
+ },
+ {
+  "id": 37,
+  "icon_data": "7017, 7018",
+  "NAME": "Gậy thần chết",
+  "gold": 1000000000,
+  "gem": -1,
+  "icon_id": 7019
+ },
+ {
+  "id": 38,
+  "icon_data": "7020, 7021",
+  "NAME": "Cánh dơi",
+  "gold": 1000000000,
+  "gem": -1,
+  "icon_id": 7022
+ },
+ {
+  "id": 39,
+  "icon_data": "7064, 7065",
+  "NAME": "Bông tuyết",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7066
+ },
+ {
+  "id": 40,
+  "icon_data": "7224, 7225",
+  "NAME": "Quả bóng virus",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7224
+ },
+ {
+  "id": 41,
+  "icon_data": "7228, 7229",
+  "NAME": "Chiếc thuyền",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7228
+ },
+ {
+  "id": 42,
+  "icon_data": "7231, 7232",
+  "NAME": "Con gà",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7231
+ },
+ {
+  "id": 43,
+  "icon_data": "7234, 7235",
+  "NAME": "Con bướm",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7243
+ },
+ {
+  "id": 44,
+  "icon_data": "7237, 7238",
+  "NAME": "Đôrêmon",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7237
+ },
+ {
+  "id": 45,
+  "icon_data": "7335, 7336",
+  "NAME": "Vòng thánh",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7335
+ },
+ {
+  "id": 46,
+  "icon_data": "7344, 7345",
+  "NAME": "Lửa ma trơi",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7344
+ },
+ {
+  "id": 47,
+  "icon_data": "7346, 7347",
+  "NAME": "Among us Trái Đất cam",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7346
+ },
+ {
+  "id": 48,
+  "icon_data": "7348, 7349",
+  "NAME": "Among us Xayda xanh dương",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7348
+ },
+ {
+  "id": 49,
+  "icon_data": "7350, 7351",
+  "NAME": "Among us Namếc xanh lục",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7350
+ },
+ {
+  "id": 50,
+  "icon_data": "7392, 7391",
+  "NAME": "Cây thông Nôel",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7392
+ },
+ {
+  "id": 51,
+  "icon_data": "7394, 7393",
+  "NAME": "Túi quà Nôel",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7394
+ },
+ {
+  "id": 52,
+  "icon_data": "7595, 7596",
+  "NAME": "Gậy trúc tre",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7895
+ },
+ {
+  "id": 53,
+  "icon_data": "7841, 7840",
+  "NAME": "Thanh kiếm Z",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 7841
+ },
+ {
+  "id": 54,
+  "icon_data": "8929, 8930",
+  "NAME": "Bó hoa đỏ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 8929
+ },
+ {
+  "id": 55,
+  "icon_data": "8931, 8932",
+  "NAME": "Bó hoa vàng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 8931
+ },
+ {
+  "id": 56,
+  "icon_data": "9359, 9360",
+  "NAME": "Trái bóng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9396
+ },
+ {
+  "id": 57,
+  "icon_data": "9400, 9401",
+  "NAME": "Cúp vàng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9402
+ },
+ {
+  "id": 58,
+  "icon_data": "9403, 9404",
+  "NAME": "Cờ teamobi",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 0
+ },
+ {
+  "id": 59,
+  "icon_data": "9487, 9488",
+  "NAME": "Con tím",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 0
+ },
+ {
+  "id": 60,
+  "icon_data": "9600, 9601",
+  "NAME": "Vỏ ốc",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9602
+ },
+ {
+  "id": 61,
+  "icon_data": "9603, 9604",
+  "NAME": "Kem cầu vồng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9605
+ },
+ {
+  "id": 62,
+  "icon_data": "9606, 9607",
+  "NAME": "Cá heo",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9608
+ },
+ {
+  "id": 63,
+  "icon_data": "9609, 9610",
+  "NAME": "Diều sắc màu",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9611
+ },
+ {
+  "id": 64,
+  "icon_data": "9612, 9613",
+  "NAME": "Diều rồng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9614
+ },
+ {
+  "id": 65,
+  "icon_data": "9622, 9623",
+  "NAME": "Mèo mun",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9624
+ },
+ {
+  "id": 66,
+  "icon_data": "9625, 9626",
+  "NAME": "Phóng săn cá",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9627
+ },
+ {
+  "id": 67,
+  "icon_data": "9628, 9629",
+  "NAME": "Phóng heo",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9630
+ },
+ {
+  "id": 68,
+  "icon_data": "9593",
+  "NAME": "Ván lướt sóng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9594
+ },
+ {
+  "id": 69,
+  "icon_data": "9642, 9643, 9644, 9645, 9646, 9647, 9648",
+  "NAME": "Kiếm phát sáng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9649
+ },
+ {
+  "id": 70,
+  "icon_data": "9828, 9828, 9829, 9830, 9831, 9832, 9833",
+  "NAME": "Búa Mjolnir",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9815
+ },
+ {
+  "id": 71,
+  "icon_data": "9817, 9817, 9818, 9819, 9820, 9821, 9822, 9823, 9824, 9825, 9826, 9827",
+  "NAME": "Búa Stormbreaker",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9814
+ },
+ {
+  "id": 72,
+  "icon_data": "9834, 9835",
+  "NAME": "Quạt ba tiêu",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9816
+ },
+ {
+  "id": 73,
+  "icon_data": "-1",
+  "NAME": "Gậy như ý",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9704
+ },
+ {
+  "id": 74,
+  "icon_data": "-1",
+  "NAME": "Bồ cào",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9706
+ },
+ {
+  "id": 75,
+  "icon_data": "-1",
+  "NAME": "Nguyệt nha sản",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9707
+ },
+ {
+  "id": 76,
+  "icon_data": "-1",
+  "NAME": "Quyền trượng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9705
+ },
+ {
+  "id": 77,
+  "icon_data": "9702, 9703",
+  "NAME": "Dao răng cưa",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9708
+ },
+ {
+  "id": 78,
+  "icon_data": "9839, 9840",
+  "NAME": "Cờ Hoa đăng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9843
+ },
+ {
+  "id": 79,
+  "icon_data": "9841, 9842",
+  "NAME": "Cờ Hoa sen",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9844
+ },
+ {
+  "id": 80,
+  "icon_data": "10648, 10649, 10650, 10651",
+  "NAME": "God Cúp",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10639
+ },
+ {
+  "id": 81,
+  "icon_data": "10900, 10901, 10902",
+  "NAME": "Cành đào",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10903
+ },
+ {
+  "id": 82,
+  "icon_data": "10896, 10897, 10899",
+  "NAME": "Cành mai",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10899
+ },
+ {
+  "id": 83,
+  "icon_data": "10610, 10611",
+  "NAME": "Cánh thiên thần",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10603
+ },
+ {
+  "id": 84,
+  "icon_data": "10608, 10609",
+  "NAME": "Cánh thiên sứ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10602
+ },
+ {
+  "id": 85,
+  "icon_data": "10698, 10699, 10700, 10701, 10702, 10703, 10704, 10705",
+  "NAME": "Bóng heo",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10706
+ },
+ {
+  "id": 86,
+  "icon_data": "9603,9604",
+  "NAME": "Cánh ác quỷ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9605
+ },
+ {
+  "id": 87,
+  "icon_data": "10669, 10670, 10671, 10672, 10673, 10674, 10675, 10676, 10677",
+  "NAME": "Top",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10678
+ },
+ {
+  "id": 88,
+  "icon_data": "11053",
+  "NAME": "flag_bag",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 11055
+ },
+ {
+  "id": 89,
+  "icon_data": "10710, 10711, 10712, 10713, 10714, 10715, 10716",
+  "NAME": "Top",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10716
+ },
+ {
+  "id": 90,
+  "icon_data": "11778,11779,11780,11781,11782,11783",
+  "NAME": "Top 2",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10845
+ },
+ {
+  "id": 91,
+  "icon_data": "11785,11786,11787,11788,11789,11790,11791",
+  "NAME": "Top 3",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10845
+ },
+ {
+  "id": 92,
+  "icon_data": "9487,9488",
+  "NAME": "bety",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 9488
+ },
+ {
+  "id": 93,
+  "icon_data": "14069,14070",
+  "NAME": "Điếu Cày",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 14069
+ },
+ {
+  "id": 94,
+  "icon_data": "14526",
+  "NAME": "Đao",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 14526
+ },
+ {
+  "id": 95,
+  "icon_data": "10517,10518",
+  "NAME": "H",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10519
+ },
+ {
+  "id": 96,
+  "icon_data": "15281, 15282, 15283",
+  "NAME": "Itachi",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15281
+ },
+ {
+  "id": 97,
+  "icon_data": "15238, 15239 ,15240",
+  "NAME": "Cánh Huyết Sát",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15238
+ },
+ {
+  "id": 98,
+  "icon_data": "15253, 15254, 15255",
+  "NAME": "Cánh Bạch Linh",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15253
+ },
+ {
+  "id": 99,
+  "icon_data": "15351,15352,15353,15354,15355",
+  "NAME": "Cánh Quang Vệ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15355
+ },
+ {
+  "id": 100,
+  "icon_data": "15278, 15279, 15280",
+  "NAME": "Đao Tứ Linh",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15278
+ },
+ {
+  "id": 101,
+  "icon_data": "15284, 15285, 15286, 15287",
+  "NAME": "Vĩ Thú",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15284
+ },
+ {
+  "id": 102,
+  "icon_data": "15288, 15289, 15290",
+  "NAME": "Kiếm Sĩ Đầu Vàng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15288
+ },
+ {
+  "id": 103,
+  "icon_data": "15291, 15292, 15293",
+  "NAME": "Kiếm Sĩ Đầu Bạc",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15291
+ },
+ {
+  "id": 104,
+  "icon_data": "15465, 15466, 15467",
+  "NAME": "Vợ 1 Của ADK",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15465
+ },
+ {
+  "id": 105,
+  "icon_data": "15468, 15469, 15470",
+  "NAME": "Vợ 2 Của ADK",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15468
+ },
+ {
+  "id": 106,
+  "icon_data": "15471, 15472, 15473",
+  "NAME": "Vợ 3 Của ADK",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15471
+ },
+ {
+  "id": 107,
+  "icon_data": "15631, 15632, 15633, 15634",
+  "NAME": "Đao Đại Ca",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15634
+ },
+ {
+  "id": 108,
+  "icon_data": "15635, 15636, 15637, 15638, 15639, 15640, 15641, 15642, 15643, 15644, 15645, 15646, 15647, 15648, 15649, 15650, 15651, 15652, 15653, 15654, 15655, 15656, 15657, 15658, 15659, 15660, 15661, 15662, 15663, 15664, 15665, 15666, 15667, 15668, 15669, 15670, 156",
+  "NAME": "GIÁC NGỘ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15736
+ },
+ {
+  "id": 109,
+  "icon_data": "15874, 15875, 15876",
+  "NAME": "Hào Quang",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15874
+ },
+ {
+  "id": 110,
+  "icon_data": "15790, 15791",
+  "NAME": "Danh Hiệu",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15790
+ },
+ {
+  "id": 111,
+  "icon_data": "15930, 15931, 15932, 15933, 15934, 15935",
+  "NAME": "Danh Hiệu",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15935
+ },
+ {
+  "id": 112,
+  "icon_data": "10719, 10720, 10721, 10722, 10723",
+  "NAME": "Hào Quang Hit",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10723
+ },
+ {
+  "id": 113,
+  "icon_data": "10730, 10731, 10732, 10733, 10734",
+  "NAME": "Hào Quang Goku",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10734
+ },
+ {
+  "id": 114,
+  "icon_data": "10735, 10736, 10737, 10738, 10739",
+  "NAME": "Hào Quang Goku Vô Cực",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10739
+ },
+ {
+  "id": 115,
+  "icon_data": "10587, 10588, 10589, 10590, 10591, 10592, 10593, 10594, 10595",
+  "NAME": "pet",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 10595
+ },
+ {
+  "id": 116,
+  "icon_data": "15332,15333",
+  "NAME": "Cánh Quang Vệ",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15333
+ },
+ {
+  "id": 117,
+  "icon_data": "15699,15700,15701,15702,15703,15704,15705",
+  "NAME": "Hào Quang DragonBall",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15704
+ },
+ {
+  "id": 118,
+  "icon_data": "15357,15358,15359,15360,15361,15362",
+  "NAME": "Cánh Vàng Ròng",
+  "gold": -1,
+  "gem": -1,
+  "icon_id": 15362
+ }
+]

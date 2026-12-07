@@ -1,0 +1,90 @@
+[
+ {
+  "id": 1,
+  "NAME": "Tân thủ"
+ },
+ {
+  "id": 2,
+  "NAME": "Tập sự sơ cấp"
+ },
+ {
+  "id": 3,
+  "NAME": "Tập sự trung cấp"
+ },
+ {
+  "id": 4,
+  "NAME": "Tập sự cao cấp"
+ },
+ {
+  "id": 5,
+  "NAME": "Tân binh"
+ },
+ {
+  "id": 6,
+  "NAME": "Chiến binh"
+ },
+ {
+  "id": 7,
+  "NAME": "Chiến binh cao cấp"
+ },
+ {
+  "id": 8,
+  "NAME": "Vệ binh"
+ },
+ {
+  "id": 9,
+  "NAME": "Vệ binh hoàng gia"
+ },
+ {
+  "id": 10,
+  "NAME": "Siêu %1 cấp 1"
+ },
+ {
+  "id": 11,
+  "NAME": "Siêu %1 cấp 2"
+ },
+ {
+  "id": 12,
+  "NAME": "Siêu %1 cấp 3"
+ },
+ {
+  "id": 13,
+  "NAME": "Siêu %1 cấp 4"
+ },
+ {
+  "id": 14,
+  "NAME": "Thần %1 cấp 1"
+ },
+ {
+  "id": 15,
+  "NAME": "Thần %1 cấp 2"
+ },
+ {
+  "id": 16,
+  "NAME": "Thần %1 cấp 3"
+ },
+ {
+  "id": 17,
+  "NAME": "Giới Vương Thần cấp 1"
+ },
+ {
+  "id": 18,
+  "NAME": "Giới Vương Thần cấp 2"
+ },
+ {
+  "id": 19,
+  "NAME": "Giới Vương Thần cấp 3"
+ },
+ {
+  "id": 20,
+  "NAME": "Thần hủy diệt cấp 1"
+ },
+ {
+  "id": 21,
+  "NAME": "Thần hủy diệt cấp 2"
+ },
+ {
+  "id": 22,
+  "NAME": "Sơ Cấp Bản Năng Vô Cực"
+ }
+]

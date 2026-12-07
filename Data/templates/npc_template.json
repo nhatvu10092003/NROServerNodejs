@@ -1,0 +1,898 @@
+[
+ {
+  "id": 0,
+  "NAME": "Ông Gôhan",
+  "head": 18,
+  "body": 19,
+  "leg": 20,
+  "avatar": 349
+ },
+ {
+  "id": 1,
+  "NAME": "Ông Paragus",
+  "head": 24,
+  "body": 25,
+  "leg": 26,
+  "avatar": 348
+ },
+ {
+  "id": 2,
+  "NAME": "Ông Moori",
+  "head": 21,
+  "body": 22,
+  "leg": 23,
+  "avatar": 347
+ },
+ {
+  "id": 3,
+  "NAME": "Rương đồ",
+  "head": 74,
+  "body": 75,
+  "leg": 265,
+  "avatar": 0
+ },
+ {
+  "id": 4,
+  "NAME": "Đậu thần",
+  "head": 84,
+  "body": 51,
+  "leg": 84,
+  "avatar": 0
+ },
+ {
+  "id": 5,
+  "NAME": "Con mèo",
+  "head": 75,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 6,
+  "NAME": "Khu vực",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 7,
+  "NAME": "Bunma",
+  "head": 42,
+  "body": 43,
+  "leg": 44,
+  "avatar": 562
+ },
+ {
+  "id": 8,
+  "NAME": "Dende",
+  "head": 45,
+  "body": 46,
+  "leg": 47,
+  "avatar": 350
+ },
+ {
+  "id": 9,
+  "NAME": "Appule",
+  "head": 3,
+  "body": 4,
+  "leg": 5,
+  "avatar": 565
+ },
+ {
+  "id": 10,
+  "NAME": "Dr. Brief",
+  "head": 784,
+  "body": 785,
+  "leg": 786,
+  "avatar": 7184
+ },
+ {
+  "id": 11,
+  "NAME": "Cargo",
+  "head": 54,
+  "body": 55,
+  "leg": 56,
+  "avatar": 641
+ },
+ {
+  "id": 12,
+  "NAME": "Cui",
+  "head": 48,
+  "body": 49,
+  "leg": 50,
+  "avatar": 639
+ },
+ {
+  "id": 13,
+  "NAME": "Quy Lão Kame",
+  "head": 33,
+  "body": 34,
+  "leg": 35,
+  "avatar": 564
+ },
+ {
+  "id": 14,
+  "NAME": "Trưởng lão Guru",
+  "head": 39,
+  "body": 40,
+  "leg": 41,
+  "avatar": 566
+ },
+ {
+  "id": 15,
+  "NAME": "Vua Vegeta",
+  "head": 36,
+  "body": 37,
+  "leg": 38,
+  "avatar": 563
+ },
+ {
+  "id": 16,
+  "NAME": "Uron",
+  "head": 61,
+  "body": 62,
+  "leg": 63,
+  "avatar": 728
+ },
+ {
+  "id": 17,
+  "NAME": "Bò Mộng",
+  "head": 80,
+  "body": 81,
+  "leg": 82,
+  "avatar": 1142
+ },
+ {
+  "id": 18,
+  "NAME": "Thần mèo Karin",
+  "head": 89,
+  "body": 90,
+  "leg": 91,
+  "avatar": 1209
+ },
+ {
+  "id": 19,
+  "NAME": "Thượng Đế",
+  "head": 86,
+  "body": 87,
+  "leg": 88,
+  "avatar": 1356
+ },
+ {
+  "id": 20,
+  "NAME": "Thần Vũ Trụ",
+  "head": 98,
+  "body": 99,
+  "leg": 100,
+  "avatar": 1357
+ },
+ {
+  "id": 21,
+  "NAME": "Bà Hạt Mít",
+  "head": 117,
+  "body": 118,
+  "leg": 119,
+  "avatar": 1410
+ },
+ {
+  "id": 22,
+  "NAME": "Trọng tài",
+  "head": 114,
+  "body": 115,
+  "leg": 116,
+  "avatar": 1411
+ },
+ {
+  "id": 23,
+  "NAME": "Ghi danh",
+  "head": 120,
+  "body": 121,
+  "leg": 122,
+  "avatar": 1415
+ },
+ {
+  "id": 24,
+  "NAME": "Rồng Thiêng",
+  "head": 103,
+  "body": 104,
+  "leg": 105,
+  "avatar": 0
+ },
+ {
+  "id": 25,
+  "NAME": "Lính canh",
+  "head": 132,
+  "body": 133,
+  "leg": 134,
+  "avatar": 1468
+ },
+ {
+  "id": 26,
+  "NAME": "Độc Nhãn",
+  "head": 144,
+  "body": 145,
+  "leg": 146,
+  "avatar": 1571
+ },
+ {
+  "id": 27,
+  "NAME": "Rồng Thần Namec",
+  "head": 0,
+  "body": 0,
+  "leg": 0,
+  "avatar": 0
+ },
+ {
+  "id": 28,
+  "NAME": "Cửa hàng ký gửi",
+  "head": 120,
+  "body": 121,
+  "leg": 122,
+  "avatar": 1415
+ },
+ {
+  "id": 29,
+  "NAME": "Rồng Đen",
+  "head": 225,
+  "body": 226,
+  "leg": 227,
+  "avatar": 2344
+ },
+ {
+  "id": 30,
+  "NAME": "Rồng 2 sao",
+  "head": 207,
+  "body": 208,
+  "leg": 209,
+  "avatar": 2333
+ },
+ {
+  "id": 31,
+  "NAME": "Rồng 3 sao",
+  "head": 210,
+  "body": 211,
+  "leg": 212,
+  "avatar": 2334
+ },
+ {
+  "id": 32,
+  "NAME": "Rồng 4 sao",
+  "head": 213,
+  "body": 214,
+  "leg": 215,
+  "avatar": 2335
+ },
+ {
+  "id": 33,
+  "NAME": "Rồng 5 sao",
+  "head": 216,
+  "body": 217,
+  "leg": 218,
+  "avatar": 2336
+ },
+ {
+  "id": 34,
+  "NAME": "Rồng 6 sao",
+  "head": 219,
+  "body": 220,
+  "leg": 221,
+  "avatar": 2337
+ },
+ {
+  "id": 35,
+  "NAME": "Rồng 7 sao",
+  "head": 222,
+  "body": 223,
+  "leg": 224,
+  "avatar": 2338
+ },
+ {
+  "id": 36,
+  "NAME": "Rồng Thần Tà Ác",
+  "head": 225,
+  "body": 226,
+  "leg": 227,
+  "avatar": 2344
+ },
+ {
+  "id": 37,
+  "NAME": "Bunma",
+  "head": 267,
+  "body": 268,
+  "leg": 269,
+  "avatar": 2752
+ },
+ {
+  "id": 38,
+  "NAME": "Ca Lích",
+  "head": 270,
+  "body": 271,
+  "leg": 272,
+  "avatar": 1364
+ },
+ {
+  "id": 39,
+  "NAME": "Santa",
+  "head": 300,
+  "body": 301,
+  "leg": 302,
+  "avatar": 2993
+ },
+ {
+  "id": 40,
+  "NAME": "Mabư mập",
+  "head": 297,
+  "body": 298,
+  "leg": 299,
+  "avatar": 0
+ },
+ {
+  "id": 41,
+  "NAME": "Trung thu",
+  "head": 120,
+  "body": 121,
+  "leg": 122,
+  "avatar": 0
+ },
+ {
+  "id": 42,
+  "NAME": "Quốc Vương",
+  "head": 442,
+  "body": 443,
+  "leg": 444,
+  "avatar": 4335
+ },
+ {
+  "id": 43,
+  "NAME": "Tổ Sư Kaio",
+  "head": 448,
+  "body": 449,
+  "leg": 450,
+  "avatar": 4389
+ },
+ {
+  "id": 44,
+  "NAME": "Ôsin",
+  "head": 433,
+  "body": 434,
+  "leg": 435,
+  "avatar": 4390
+ },
+ {
+  "id": 45,
+  "NAME": "Kibit",
+  "head": 436,
+  "body": 437,
+  "leg": 438,
+  "avatar": 4391
+ },
+ {
+  "id": 46,
+  "NAME": "Babiđây",
+  "head": 430,
+  "body": 431,
+  "leg": 432,
+  "avatar": 4388
+ },
+ {
+  "id": 47,
+  "NAME": "Giu-ma Béo",
+  "head": 445,
+  "body": 446,
+  "leg": 447,
+  "avatar": 4339
+ },
+ {
+  "id": 48,
+  "NAME": "Ngộ Không",
+  "head": 462,
+  "body": 463,
+  "leg": 464,
+  "avatar": 4520
+ },
+ {
+  "id": 49,
+  "NAME": "Đường Tăng",
+  "head": 467,
+  "body": 468,
+  "leg": 469,
+  "avatar": 4544
+ },
+ {
+  "id": 50,
+  "NAME": "Trứng Trứng ",
+  "head": 1994,
+  "body": 1995,
+  "leg": 1996,
+  "avatar": 15073
+ },
+ {
+  "id": 51,
+  "NAME": "Trái Dưa",
+  "head": 1991,
+  "body": 1992,
+  "leg": 1993,
+  "avatar": 15073
+ },
+ {
+  "id": 52,
+  "NAME": "Hùng Vương",
+  "head": 484,
+  "body": 485,
+  "leg": 486,
+  "avatar": 0
+ },
+ {
+  "id": 53,
+  "NAME": "Tapion",
+  "head": 481,
+  "body": 482,
+  "leg": 483,
+  "avatar": 4668
+ },
+ {
+  "id": 54,
+  "NAME": "Gojo",
+  "head": 1216,
+  "body": 1217,
+  "leg": 1218,
+  "avatar": 16037
+ },
+ {
+  "id": 55,
+  "NAME": "Berrus",
+  "head": 508,
+  "body": 509,
+  "leg": 510,
+  "avatar": 5067
+ },
+ {
+  "id": 56,
+  "NAME": "Whis",
+  "head": 505,
+  "body": 506,
+  "leg": 507,
+  "avatar": 5073
+ },
+ {
+  "id": 57,
+  "NAME": "Champa",
+  "head": 511,
+  "body": 512,
+  "leg": 513,
+  "avatar": 0
+ },
+ {
+  "id": 58,
+  "NAME": "Vados",
+  "head": 530,
+  "body": 531,
+  "leg": 532,
+  "avatar": 5074
+ },
+ {
+  "id": 59,
+  "NAME": "Trọng tài",
+  "head": 533,
+  "body": 534,
+  "leg": 535,
+  "avatar": 0
+ },
+ {
+  "id": 60,
+  "NAME": "Goku SSJ",
+  "head": 101,
+  "body": 57,
+  "leg": 66,
+  "avatar": 1359
+ },
+ {
+  "id": 61,
+  "NAME": "Goku SSJ",
+  "head": 0,
+  "body": 523,
+  "leg": 524,
+  "avatar": 516
+ },
+ {
+  "id": 62,
+  "NAME": "Potage",
+  "head": 621,
+  "body": 622,
+  "leg": 623,
+  "avatar": 5828
+ },
+ {
+  "id": 63,
+  "NAME": "Jaco",
+  "head": 624,
+  "body": 625,
+  "leg": 626,
+  "avatar": 5833
+ },
+ {
+  "id": 64,
+  "NAME": "Thiên Sứ Whis",
+  "head": 505,
+  "body": 506,
+  "leg": 507,
+  "avatar": 5073
+ },
+ {
+  "id": 65,
+  "NAME": "Yarirobe",
+  "head": 77,
+  "body": 78,
+  "leg": 79,
+  "avatar": 0
+ },
+ {
+  "id": 66,
+  "NAME": "Nồi bánh",
+  "head": 766,
+  "body": 767,
+  "leg": 768,
+  "avatar": 7084
+ },
+ {
+  "id": 67,
+  "NAME": "Mr Popo",
+  "head": 83,
+  "body": 84,
+  "leg": 85,
+  "avatar": 2132
+ },
+ {
+  "id": 68,
+  "NAME": "Panchy",
+  "head": 787,
+  "body": 788,
+  "leg": 789,
+  "avatar": 7188
+ },
+ {
+  "id": 69,
+  "NAME": "Bư Han",
+  "head": 439,
+  "body": 440,
+  "leg": 441,
+  "avatar": 4553
+ },
+ {
+  "id": 70,
+  "NAME": "Bardock",
+  "head": 1012,
+  "body": 1013,
+  "leg": 1014,
+  "avatar": 9075
+ },
+ {
+  "id": 71,
+  "NAME": "Berry",
+  "head": 1015,
+  "body": 1016,
+  "leg": 1017,
+  "avatar": 9076
+ },
+ {
+  "id": 72,
+  "NAME": "Unknown",
+  "head": 1143,
+  "body": 1144,
+  "leg": 1145,
+  "avatar": 10477
+ },
+ {
+  "id": 73,
+  "NAME": "Fide",
+  "head": 1062,
+  "body": 1063,
+  "leg": 1064,
+  "avatar": 9493
+ },
+ {
+  "id": 74,
+  "NAME": "Tori-Bot",
+  "head": 1143,
+  "body": 1144,
+  "leg": 1145,
+  "avatar": 10477
+ },
+ {
+  "id": 75,
+  "NAME": "Thiên Sứ Trái Đất",
+  "head": 1186,
+  "body": 1193,
+  "leg": 1194,
+  "avatar": 10906
+ },
+ {
+  "id": 76,
+  "NAME": "Thiên Sứ Namec",
+  "head": 1188,
+  "body": 1196,
+  "leg": 1197,
+  "avatar": 10908
+ },
+ {
+  "id": 77,
+  "NAME": "Thiên Sứ Xayda",
+  "head": 1187,
+  "body": 1190,
+  "leg": 1191,
+  "avatar": 10907
+ },
+ {
+  "id": 78,
+  "NAME": "Mị nương",
+  "head": 841,
+  "body": 842,
+  "leg": 843,
+  "avatar": 7711
+ },
+ {
+  "id": 79,
+  "NAME": "Thỏ Đại Ca",
+  "head": 403,
+  "body": 404,
+  "leg": 405,
+  "avatar": 4118
+ },
+ {
+  "id": 80,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 81,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 82,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 83,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 84,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 85,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 86,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 87,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 88,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 89,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 90,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 91,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 92,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 93,
+  "NAME": "",
+  "head": -1,
+  "body": -1,
+  "leg": -1,
+  "avatar": 0
+ },
+ {
+  "id": 94,
+  "NAME": "Trứng Bill",
+  "head": 1994,
+  "body": 1995,
+  "leg": 1996,
+  "avatar": 15073
+ },
+ {
+  "id": 95,
+  "NAME": "Khỉ đầu moi",
+  "head": 1219,
+  "body": 193,
+  "leg": 194,
+  "avatar": 2249
+ },
+ {
+  "id": 96,
+  "NAME": "Granola",
+  "head": 2018,
+  "body": 2019,
+  "leg": 2020,
+  "avatar": 15233
+ },
+ {
+  "id": 97,
+  "NAME": "Quả trứng linh thú",
+  "head": 1997,
+  "body": 1998,
+  "leg": 1999,
+  "avatar": 15072
+ },
+ {
+  "id": 98,
+  "NAME": "Ông già Noel",
+  "head": 657,
+  "body": 658,
+  "leg": 659,
+  "avatar": 0
+ },
+ {
+  "id": 99,
+  "NAME": "Cây thông Noel",
+  "head": 2003,
+  "body": 2004,
+  "leg": 2005,
+  "avatar": 0
+ },
+ {
+  "id": 100,
+  "NAME": "Girlkun",
+  "head": 391,
+  "body": 392,
+  "leg": 393,
+  "avatar": 0
+ },
+ {
+  "id": 101,
+  "NAME": "Rồng Namec",
+  "head": 2027,
+  "body": 2028,
+  "leg": 2029,
+  "avatar": 2337
+ },
+ {
+  "id": 102,
+  "NAME": "Monaito",
+  "head": 2021,
+  "body": 2022,
+  "leg": 2023,
+  "avatar": 15237
+ },
+ {
+  "id": 103,
+  "NAME": "Monkey D. Luffy",
+  "head": 582,
+  "body": 583,
+  "leg": 584,
+  "avatar": 5717
+ },
+ {
+  "id": 104,
+  "NAME": "Roronoa Zoro",
+  "head": 585,
+  "body": 586,
+  "leg": 587,
+  "avatar": 5718
+ },
+ {
+  "id": 105,
+  "NAME": "Vinsmoke Sanji",
+  "head": 588,
+  "body": 589,
+  "leg": 590,
+  "avatar": 5715
+ },
+ {
+  "id": 106,
+  "NAME": "Nami",
+  "head": 600,
+  "body": 601,
+  "leg": 602,
+  "avatar": 5713
+ },
+ {
+  "id": 107,
+  "NAME": "Nico Robin",
+  "head": 603,
+  "body": 604,
+  "leg": 605,
+  "avatar": 5712
+ },
+ {
+  "id": 108,
+  "NAME": "Usopp",
+  "head": 597,
+  "body": 598,
+  "leg": 599,
+  "avatar": 5714
+ },
+ {
+  "id": 109,
+  "NAME": "Chopper",
+  "head": 606,
+  "body": 607,
+  "leg": 608,
+  "avatar": 5680
+ },
+ {
+  "id": 110,
+  "NAME": "Franky",
+  "head": 594,
+  "body": 595,
+  "leg": 596,
+  "avatar": 5720
+ },
+ {
+  "id": 111,
+  "NAME": "Brook",
+  "head": 591,
+  "body": 592,
+  "leg": 593,
+  "avatar": 5719
+ }
+]

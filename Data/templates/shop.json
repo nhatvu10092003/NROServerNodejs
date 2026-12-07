@@ -1,0 +1,170 @@
+[
+ {
+  "id": 1,
+  "npc_id": 7,
+  "tag_name": "BUNMA",
+  "type_shop": 0
+ },
+ {
+  "id": 2,
+  "npc_id": 8,
+  "tag_name": "DENDE",
+  "type_shop": 0
+ },
+ {
+  "id": 3,
+  "npc_id": 9,
+  "tag_name": "APPULE",
+  "type_shop": 0
+ },
+ {
+  "id": 4,
+  "npc_id": 16,
+  "tag_name": "URON",
+  "type_shop": 0
+ },
+ {
+  "id": 5,
+  "npc_id": 39,
+  "tag_name": "SANTA_HEAD",
+  "type_shop": 0
+ },
+ {
+  "id": 6,
+  "npc_id": 21,
+  "tag_name": "BUA_1H",
+  "type_shop": 0
+ },
+ {
+  "id": 7,
+  "npc_id": 21,
+  "tag_name": "BUA_8H",
+  "type_shop": 0
+ },
+ {
+  "id": 8,
+  "npc_id": 21,
+  "tag_name": "BUA_1M",
+  "type_shop": 0
+ },
+ {
+  "id": 9,
+  "npc_id": 39,
+  "tag_name": "SANTA",
+  "type_shop": 0
+ },
+ {
+  "id": 10,
+  "npc_id": 37,
+  "tag_name": "BUNMA_FUTURE",
+  "type_shop": 0
+ },
+ {
+  "id": 11,
+  "npc_id": 55,
+  "tag_name": "HUY_DIET",
+  "type_shop": 0
+ },
+ {
+  "id": 12,
+  "npc_id": 39,
+  "tag_name": "SANTA_RUBY",
+  "type_shop": 0
+ },
+ {
+  "id": 13,
+  "npc_id": 39,
+  "tag_name": "SANTA_EVENT",
+  "type_shop": 0
+ },
+ {
+  "id": 14,
+  "npc_id": 7,
+  "tag_name": "test_shop",
+  "type_shop": 0
+ },
+ {
+  "id": 15,
+  "npc_id": 56,
+  "tag_name": "THIEN_SU",
+  "type_shop": 0
+ },
+ {
+  "id": 16,
+  "npc_id": 18,
+  "tag_name": "KARIN",
+  "type_shop": 0
+ },
+ {
+  "id": 17,
+  "npc_id": 39,
+  "tag_name": "SHOP_NGU_SAC",
+  "type_shop": 3
+ },
+ {
+  "id": 18,
+  "npc_id": 49,
+  "tag_name": "TAYDUKY",
+  "type_shop": 3
+ },
+ {
+  "id": 19,
+  "npc_id": 106,
+  "tag_name": "EVENT_MUA_HE",
+  "type_shop": 3
+ },
+ {
+  "id": 20,
+  "npc_id": 75,
+  "tag_name": "TRAIDAT",
+  "type_shop": 3
+ },
+ {
+  "id": 21,
+  "npc_id": 76,
+  "tag_name": "NAMEC",
+  "type_shop": 3
+ },
+ {
+  "id": 22,
+  "npc_id": 77,
+  "tag_name": "XAYDA",
+  "type_shop": 3
+ },
+ {
+  "id": 23,
+  "npc_id": 74,
+  "tag_name": "SHOPHOME",
+  "type_shop": 0
+ },
+ {
+  "id": 24,
+  "npc_id": 74,
+  "tag_name": "RUBY",
+  "type_shop": 3
+ },
+ {
+  "id": 25,
+  "npc_id": 68,
+  "tag_name": "THUCUNG",
+  "type_shop": 3
+ },
+ {
+  "id": 26,
+  "npc_id": 55,
+  "tag_name": "Bill",
+  "type_shop": 3
+ },
+ {
+  "id": 27,
+  "npc_id": 101,
+  "tag_name": "DOITRUNGTHUONG",
+  "type_shop": 3
+ },
+ {
+  "id": 28,
+  "npc_id": 101,
+  "tag_name": "DOITRUNGVIP",
+  "type_shop": 3
+ }
+]

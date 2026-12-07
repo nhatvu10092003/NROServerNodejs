@@ -1,0 +1,89 @@
+// Copyright (c) 2026 Nhat Vu
+// Author: Nhat Vu
+// Email: nhatvu10092003@outlook.com
+// Phone: 0348253995
+export class ConstMob {
+  static MOC_NHAN = 0;
+  static KHUNG_LONG = 1;
+  static LON_LOI = 2;
+  static QUY_DAT = 3;
+  static KHUNG_LONG_ME = 4;
+  static LON_LOI_ME = 5;
+  static QUY_DAT_ME = 6;
+
+  static THAN_LAN_BAY = 7;
+  static PHI_LONG = 8;
+  static QUY_BAY = 9;
+  static THAN_LAN_ME = 10;
+  static PHI_LONG_ME = 11;
+  static QUY_BAY_ME = 12;
+
+  static OC_MUON_HON = 13;
+  static OC_SEN = 14;
+  static HEO_XAYDA_ME = 15;
+  static HEO_RUNG = 16;
+  static HEO_DA_XANH = 17;
+  static HEO_XAYDA = 18;
+  static HEO_RUNG_ME = 19;
+  static HEO_XANH_ME = 20;
+  static ALIEN = 21;
+  static BULON = 22;
+  static UKULELE = 23;
+  static QUY_MAP = 24;
+  static TAMBOURINE = 25;
+  static DRUM = 26;
+  static AKKUMAN = 27;
+  static THAN_LAN_BAY_2 = 28;
+  static PHI_LONG_2 = 29;
+  static QUY_BAY_2 = 30;
+  static KHONG_TAC = 31;
+  static QUY_DAU_TO = 32;
+  static QUY_DIA_NGUC = 33;
+  static LINH_DOC_NHAN = 34;
+  static LINH_DOC_NHAN2 = 35;
+  static SOI_XAM = 36;
+  static ROBOT_BAY = 37;
+  static ROBOT_THEP = 38;
+  static NAPPA = 39;
+  static SOLDIER = 40;
+  static APPULE = 41;
+  static RASPBERRY = 42;
+  static THAN_LAN_XANH = 43;
+  static QUY_DAU_NHON = 44;
+  static QUY_DAU_VANG = 45;
+  static QUY_DA_TIM = 46;
+  static QUY_GIA = 47;
+  static CA_SAU = 48;
+  static DOI_DA_XANH = 49;
+  static QUY_CHIM = 50;
+  static LINH_DAU_TROC = 51;
+  static LINH_TAI_DAI = 52;
+  static LINH_VU_TRU = 53;
+  static KHI_LONG_DEN = 54;
+  static KHI_GIAP_SAT = 55;
+  static KHI_LONG_DO = 56;
+  static KHI_LONG_VANG = 57;
+  static XEN_CON_CAP_1 = 58;
+  static XEN_CON_CAP_2 = 59;
+  static XEN_CON_CAP_3 = 60;
+  static XEN_CON_CAP_4 = 61;
+  static XEN_CON_CAP_5 = 62;
+  static XEN_CON_CAP_6 = 63;
+  static XEN_CON_CAP_7 = 64;
+  static XEN_CON_CAP_8 = 65;
+  static TAI_TIM = 66;
+  static ABO = 67;
+  static KADO = 68;
+  static DA_XANH = 69;
+  static HIRUDEGARN = 70;
+  static VUA_BACH_TUOC = 71;
+  static ROBOT_BAO_VE = 72;
+  static KAWAZU = 73;
+  static KINKARN = 74;
+  static ARBEE = 75;
+  static CO_MAY_HUY_DIET = 76;
+  static GAU_TUONG_CUOP = 77;
+  static KHI_LONG_XANH = 78;
+  static TABURINE_DO = 79;
+  static TRU_INVIS = 82;
+}
