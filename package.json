@@ -17,7 +17,7 @@
     "type": "git",
     "url": "git+https://github.com/nhatvu10092003/NROServerNodejs.git"
   },
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Nhat Vu <nhatvu10092003@gmail.com>",
   "type": "module",
   "main": "Src/Index.js",
