@@ -44,12 +44,25 @@ export class Npc {
     }
   }
 
-  createOtherMenu(player, indexMenu, npcSay, menuSelect, object) {
+  createOtherMenu(player, indexMenu, npcSay, menuSelect, ...rest) {
+    let object = undefined;
+    let menus;
+    if (Array.isArray(menuSelect)) {
+      menus = [...menuSelect];
+      for (const r of rest) {
+        if (typeof r === 'string') menus.push(r);
+        else object = r;
+      }
+    } else if (rest.length === 1 && typeof rest[0] !== 'string') {
+      menus = [menuSelect];
+      object = rest[0];
+    } else {
+      menus = [menuSelect, ...rest];
+    }
     if (object !== undefined) {
       const NpcFactory = getService('NpcFactory');
       if (NpcFactory) NpcFactory.PLAYERID_OBJECT.set(player.id, object);
     }
-    const menus = Array.isArray(menuSelect) ? menuSelect : [menuSelect];
     try {
       player.iDMark.setIndexMenu(indexMenu);
       const msg = new Message(32);

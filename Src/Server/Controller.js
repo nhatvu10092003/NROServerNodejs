@@ -14,8 +14,10 @@ import { TemplateDB } from '../Models/Template.js';
 import { Util } from '../Core/Util.js';
 import { Logger } from '../Core/Logger.js';
 import { getService, registerService } from '../Core/registry.js';
+import { Message } from '../Network/Message.js';
 import { Maintenance } from './Maintenance.js';
 import { MenuController } from './MenuController.js';
+import { TransactionService } from '../Services/Func/TransactionService.js';
 
 
 
@@ -312,9 +314,32 @@ export class Controller {
           }
           break;
         case -33:
-        case -23:
           if (player != null) {
             this._svc('ChangeMapService')?.changeMapWaypoint(player);
+            this._svc('Service')?.hideWaitDialog(player);
+          }
+          break;
+        case -23:
+          if (player != null) {
+            // Java goc bo qua payload cua cmd -23 (client Extract gui rong).
+            // Client NV gui them mapId/zoneId/x/y; mapId = -1 (sbyte) van la waypoint.
+            let mapId = -1;
+            let zoneId = -1;
+            let x = -1;
+            let y = -1;
+            try {
+              if (_msg.reader().remaining() >= 6) {
+                mapId = _msg.reader().readByte();
+                zoneId = _msg.reader().readByte();
+                x = _msg.reader().readShort();
+                y = _msg.reader().readShort();
+              }
+            } catch (e) {}
+            if (mapId !== -1 && mapId !== 255) {
+              this._svc('ChangeMapService')?.changeMap(player, mapId, zoneId, x, y, ChangeMapService.NON_SPACE_SHIP);
+            } else {
+              this._svc('ChangeMapService')?.changeMapWaypoint(player);
+            }
             this._svc('Service')?.hideWaitDialog(player);
           }
           break;
@@ -456,6 +481,217 @@ export class Controller {
             this._svc('PlayerService')?.hoiSinh(player);
           }
           break;
+        case 91: {
+          if (player != null) {
+            const Client = this._svc('Client');
+            const Service = this._svc('Service');
+            const toName = _msg.reader().readUTF();
+            const text = _msg.reader().readUTF();
+            if (Util.canDoWithTime(player.iDMark.lastTimeChatPrivate, 5000)) {
+              player.iDMark.lastTimeChatPrivate = Date.now();
+              const target = Client ? Client.getPlayer(toName) : null;
+              if (target != null && target !== player && Service) {
+                Service.chatPrivate(player, target, text);
+              } else if (Service) {
+                Service.sendThongBao(player, 'Người chơi không online');
+              }
+            }
+          }
+          break;
+        }
+        case 53: {
+          if (player != null) {
+            const Client = this._svc('Client');
+            const FriendAndEnemyService = this._svc('FriendAndEnemyService');
+            const Service = this._svc('Service');
+            const name = _msg.reader().readUTF();
+            const target = Client ? Client.getPlayer(name) : null;
+            if (target != null && FriendAndEnemyService) {
+              if (target.id === player.id) {
+                if (Service) Service.sendThongBao(player, 'Không thể kết bạn với chính mình');
+              } else {
+                FriendAndEnemyService.makeFriend(player, target.id);
+              }
+            } else if (Service) {
+              Service.sendThongBao(player, 'Không tìm thấy người chơi');
+            }
+          }
+          break;
+        }
+        case 90: {
+          if (player != null) {
+            const Client = this._svc('Client');
+            const charId = _msg.reader().readInt();
+            const indexUI = _msg.reader().readByte();
+            const target = Client ? Client.getPlayer(charId) : null;
+            const item = target?.inventory?.itemsBody?.[indexUI];
+            if (item != null) {
+              const msg = new Message(90);
+              msg.writer().writeByte(indexUI);
+              msg.writer().writeInt(item.saleCoinLock || 0);
+              msg.writer().writeByte(item.sys || 0);
+              for (const io of item.itemOptions || []) {
+                msg.writer().writeByte(io.optionTemplate.id);
+                msg.writer().writeShort(io.param);
+              }
+              player.sendMessage(msg);
+              msg.cleanup();
+            }
+          }
+          break;
+        }
+        case 35: {
+          if (player != null) {
+            const typeUI = _msg.reader().readByte();
+            const indexUI = _msg.reader().readByte();
+            const inv = player.inventory;
+            const arr = typeUI === 0 ? inv.itemsBody : typeUI === 2 ? inv.itemsBox : inv.itemsBag;
+            const item = arr?.[indexUI];
+            const Service = this._svc('Service');
+            if (item != null && Service) {
+              let info = item.template.name;
+              for (const io of item.itemOptions || []) {
+                info += '\n' + (io.optionTemplate?.name || '') + ' ' + io.param;
+              }
+              Service.sendThongBaoOK(player, info);
+            } else if (Service) {
+              Service.sendThongBao(player, 'Không tìm thấy vật phẩm');
+            }
+          }
+          break;
+        }
+        case 40: {
+          if (player != null) {
+            _msg.reader().readByte();
+            _msg.reader().readByte();
+            try { _msg.reader().readByte(); } catch (e) {}
+            if (player.playerTask?.taskMain) this._svc('TaskService')?.sendTaskMain(player);
+          }
+          break;
+        }
+        case 36: {
+          if (player != null) {
+            const charId = _msg.reader().readInt();
+            const fake = new Message(-86);
+            fake.writer().writeByte(TransactionService.SEND_INVITE_TRADE);
+            fake.writer().writeInt(charId);
+            this._svc('TransactionService')?.controller(player, fake);
+          }
+          break;
+        }
+        case 37: {
+          if (player != null) {
+            const playerMapId = _msg.reader().readInt();
+            const fake = new Message(-86);
+            fake.writer().writeByte(TransactionService.ACCEPT_TRADE);
+            fake.writer().writeInt(playerMapId);
+            this._svc('TransactionService')?.controller(player, fake);
+          }
+          break;
+        }
+        case 50: {
+          if (player != null) {
+            const fake = new Message(-86);
+            fake.writer().writeByte(TransactionService.CANCEL_TRADE);
+            this._svc('TransactionService')?.controller(player, fake);
+          }
+          break;
+        }
+        case 39: {
+          if (player != null) {
+            const fake = new Message(-86);
+            fake.writer().writeByte(TransactionService.ACCEPT);
+            this._svc('TransactionService')?.controller(player, fake);
+          }
+          break;
+        }
+        case 38: {
+          if (player != null) {
+            const coin = _msg.reader().readInt();
+            const count = _msg.reader().readByte();
+            const indices = [];
+            for (let i = 0; i < count; i++) indices.push(_msg.reader().readByte());
+            const trade = TransactionService.PLAYER_TRADE.get(player);
+            if (trade != null) {
+              if (coin > 0) trade.addItemTrade(player, -1, coin);
+              for (const idx of indices) {
+                const bag = player === trade.player1 ? trade.itemsBag1 : trade.itemsBag2;
+                const qty = bag?.[idx]?.quantity || 1;
+                trade.addItemTrade(player, idx, qty);
+              }
+              trade.lockTran(player);
+            }
+          }
+          break;
+        }
+        case 126: {
+          try { session.androidPack = _msg.reader().readUTF(); } catch (e) {}
+          break;
+        }
+        case 27: {
+          if (player != null) {
+            const menuId = _msg.reader().readShort();
+            MenuController.getInstance().dispatchMenu(player, menuId);
+          }
+          break;
+        }
+        case 88: {
+          if (player != null) {
+            const menuId = _msg.reader().readShort();
+            const text = _msg.reader().readUTF();
+            MenuController.getInstance().dispatchTextBox(player, menuId, text);
+          }
+          break;
+        }
+        case 14: {
+          if (player != null) {
+            try {
+              _msg.reader().readBoolean();
+              _msg.reader().readByte();
+              while (true) _msg.reader().readByte();
+            } catch (e) {}
+          }
+          break;
+        }
+        case 67: {
+          if (player != null) {
+            try {
+              const mobCount = _msg.reader().readByte();
+              for (let i = 0; i < mobCount; i++) _msg.reader().readByte();
+              const Service = this._svc('Service');
+              while (true) {
+                const charId = _msg.reader().readInt();
+                if (charId > 0 && charId !== player.id && Service) Service.attackPlayer(player, charId);
+              }
+            } catch (e) {}
+          }
+          break;
+        }
+        case 125: {
+          if (player != null) {
+            let type = 0;
+            try { type = _msg.reader().readByte(); } catch (e) {}
+            if ((type === 4 || type === 5) && player.pet) player.pet.changeStatus(4);
+          }
+          break;
+        }
+        case 16:
+        case 17:
+        case 59:
+        case 62:
+        case 75:
+        case 76:
+        case 77:
+        case 79: {
+          if (player != null) {
+            try {
+              if (cmd === 16 || cmd === 17 || cmd === 75) _msg.reader().readUTF();
+              else if (cmd !== 79) _msg.reader().readInt();
+            } catch (e) {}
+            this._svc('Service')?.sendThongBao(player, 'Chức năng tổ đội chưa hỗ trợ');
+          }
+          break;
+        }
         default:
           break;
       }
@@ -478,6 +714,37 @@ export class Controller {
             const Manager = this._svc('Manager');
             if (Manager && Manager.LOCAL) break;
             try { msg.reader().readUTF(); } catch (e) {}
+            break;
+          }
+          case 1: {
+            // Dang ky tai khoan ngay trong game (packet cua client Service.requestRegister):
+            // UTF user, UTF pass, [UTF usernameAo, UTF passAo].
+            // Tra loi cmd 1: boolean ket qua (+ UTF thong bao loi neu that bai)
+            // de client Controller case 1 tu dong doLogin() -> chua co nhan vat
+            // thi server gui cmd 2 -> man hinh tao nhan vat (choi moi vao la tao nhan vat luon).
+            const user = msg.reader().readUTF();
+            const pass = msg.reader().readUTF();
+            try { msg.reader().readUTF(); msg.reader().readUTF(); } catch (e) {}
+            const replyRegister = (ok, text) => {
+              const m = new Message(1);
+              m.writer().writeBoolean(ok);
+              if (!ok) m.writer().writeUTF(text || 'Đăng ký thất bại');
+              session.sendMessage(m);
+              m.cleanup();
+            };
+            if (!(user.length >= 4 && user.length <= 18)) {
+              replyRegister(false, 'Tài khoản phải có độ dài 4-18 ký tự');
+            } else if (!(pass.length >= 5 && pass.length <= 18)) {
+              replyRegister(false, 'Mật khẩu phải có độ dài 5-18 ký tự');
+            } else {
+              const existing = await Database.getAccountByUsername(user);
+              if (existing) {
+                replyRegister(false, 'Tài khoản đã tồn tại');
+              } else {
+                await Database.insertAccount(user, pass);
+                replyRegister(true);
+              }
+            }
             break;
           }
           case 2:
@@ -525,6 +792,7 @@ export class Controller {
                 player.playerSkill.sendSkillShortCut();
                 this._svc('ItemTimeService')?.sendAllItemTime(player);
                 this._svc('TaskService')?.sendInfoCurrentTask(player);
+                this._svc('TaskService')?.sendTaskMain(player);
               }
             }
             break;

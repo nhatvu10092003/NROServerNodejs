@@ -26,7 +26,9 @@ class DatabaseFacade {
   }
 
   flush() {
-    if (this.backend) this.backend.flush();
+    if (!this.backend) return;
+    if (typeof this.backend.flushAll === 'function') this.backend.flushAll();
+    else if (typeof this.backend.flush === 'function') this.backend.flush();
   }
 
   async ping() {
@@ -46,7 +48,7 @@ class DatabaseFacade {
 
   async close() {
     if (this.backend && typeof this.backend.close === 'function') await this.backend.close();
-    else if (this.backend) this.backend.flush();
+    else this.flush();
   }
 
   
@@ -79,6 +81,13 @@ class DatabaseFacade {
   
   getGiftCodeRow(code) { return this.backend.getGiftCodeRow(code); }
   updateGiftCodeRow(id, patch) { return this.backend.updateGiftCodeRow(id, patch); }
+  // MaQuaTang goi theo code; truoc day khong co -> optional chaining bo qua im lang
+  async updateGiftCodeRowByCode(code, patch) {
+    const row = await this.getGiftCodeRow(code);
+    if (!row) return false;
+    await this.updateGiftCodeRow(row.id, patch);
+    return true;
+  }
   insertHistoryGold(name, gold) { return this.backend.insertHistoryGold(name, gold); }
   insertHistoryReceiveGoldBar(...args) { return this.backend.insertHistoryReceiveGoldBar(...args); }
   deleteHistoryTransactions() { return this.backend.deleteHistoryTransactions(); }

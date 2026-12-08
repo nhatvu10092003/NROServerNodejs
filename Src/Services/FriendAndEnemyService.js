@@ -110,7 +110,6 @@ export class FriendAndEnemyService {
       for (const f of player.friends) {
         msg.writer().writeInt(f.id);
         msg.writer().writeShort(f.head);
-        msg.writer().writeShort(-1);
         msg.writer().writeShort(f.body);
         msg.writer().writeShort(f.leg);
         msg.writer().writeByte(f.bag);
@@ -135,7 +134,6 @@ export class FriendAndEnemyService {
       for (const e of player.enemies) {
         msg.writer().writeInt(e.id);
         msg.writer().writeShort(e.head);
-        msg.writer().writeShort(-1);
         msg.writer().writeShort(e.body);
         msg.writer().writeShort(e.leg);
         msg.writer().writeShort(e.bag);

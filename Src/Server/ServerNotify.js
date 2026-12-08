@@ -42,8 +42,11 @@ export class ServerNotify {
         this.sendThongBaoBenDuoi(this.notifies.shift());
       }
       if (Util.canDoWithTime(this.lastTimeGK, 32000)) {
-        this.sendThongBaoBenDuoi('Ngọc Rồng Toman xin chúc các bạn chơi game thật vui vẻ!');
+        this.sendThongBaoBenDuoi('NVDragonBall xin chúc các bạn chơi game thật vui vẻ!');
         this.lastTimeGK = Date.now();
+      }
+      if(Util.canDoWithTime(this.lastTimeGK,25000)) {
+        this.sendThongBaoBenDuoi('Game được xây dựng và Remake bởi Nhật Vũ')
       }
       if (Service) void Service;
     } catch (e) {}
@@ -72,9 +75,9 @@ export class ServerNotify {
     try {
       const Manager = getService('Manager');
       const list = Manager ? Manager.NOTIFY : [];
-      msg = new Message(50);
-      msg.writer().writeByte(10);
       const n = Math.min(10, list.length);
+      msg = new Message(50);
+      msg.writer().writeByte(n);
       for (let i = 0; i < n; i++) {
         const arr = String(list[i]).split('<>');
         msg.writer().writeShort(i);

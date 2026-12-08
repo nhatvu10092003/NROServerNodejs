@@ -455,7 +455,6 @@ export class ClanService {
           for (const cm of clan.getMembers()) {
             msg.writer().writeInt(cm.id);
             msg.writer().writeShort(cm.head);
-            msg.writer().writeShort(-1);
             msg.writer().writeShort(cm.leg);
             msg.writer().writeShort(cm.body);
             msg.writer().writeUTF(cm.name);
@@ -497,7 +496,6 @@ export class ClanService {
         for (const cm of player.clan.getMembers()) {
           msg.writer().writeInt(cm.id);
           msg.writer().writeShort(cm.head);
-          msg.writer().writeShort(-1);
           msg.writer().writeShort(cm.leg);
           msg.writer().writeShort(cm.body);
           msg.writer().writeUTF(cm.name);

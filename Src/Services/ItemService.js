@@ -6,7 +6,7 @@ import { Item } from '../Models/Item/Item.js';
 import { TemplateDB } from '../Models/Template.js';
 import { TimeUtil } from '../Core/TimeUtil.js';
 import { Util } from '../Core/Util.js';
-import { registerService } from '../Core/registry.js';
+import { getService, registerService } from '../Core/registry.js';
 
 
 
@@ -151,6 +151,32 @@ export class ItemService {
     return item;
   }
 
+  _openBoxGift(player, tempId) {
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    const Service = getService('Service');
+    if (!InventoryServiceNew) return;
+    if (InventoryServiceNew.getCountEmptyBag(player) <= 1) {
+      Service?.sendThongBao(player, 'Bạn phải có ít nhất 1 ô trống hành trang');
+      return;
+    }
+    const item = this.createItemSetKichHoat(tempId, 1);
+    InventoryServiceNew.addItemBag(player, item);
+    InventoryServiceNew.sendItemBags(player);
+    Service?.sendThongBao(player, 'Bạn đã nhận được ' + item.template.name);
+  }
+
+  openBoxtorobo(player) {
+    this._openBoxGift(player, 2093);
+  }
+
+  openBoxdua(player) {
+    this._openBoxGift(player, 569);
+  }
+
+  openBoxngocboi(player) {
+    this._openBoxGift(player, 2072);
+  }
+
   createItemDoHuyDiet(tempId, quantity) {
     const item = new Item();
     item.template = this.getTemplate(tempId);
@@ -174,6 +200,151 @@ export class ItemService {
 
   getTemplate(id) {
     return TemplateDB.getItemTemplate(id);
+  }
+
+  getListOptionItemShop(id) {
+    const list = [];
+    const Manager = getService('Manager');
+    const shops = Manager && Manager.SHOPS ? Manager.SHOPS : TemplateDB.SHOPS || [];
+    outer: for (const shop of shops) {
+      for (const tabShop of shop.tabShops || []) {
+        for (const itemShop of tabShop.itemShops || []) {
+          if (itemShop.temp && itemShop.temp.id == id && list.length == 0) {
+            for (const io of itemShop.options || []) list.push(io);
+            break outer;
+          }
+        }
+      }
+    }
+    return list;
+  }
+
+  optionIdSKH(skhId) {
+    switch (skhId) {
+      case 127: return 139;
+      case 128: return 140;
+      case 129: return 141;
+      case 130: return 142;
+      case 131: return 143;
+      case 132: return 144;
+      case 133: return 136;
+      case 134: return 137;
+      case 135: return 138;
+    }
+    return 0;
+  }
+
+  optionItemSKH(typeItem) {
+    switch (typeItem) {
+      case 0: return 47;
+      case 1: return 6;
+      case 2: return 0;
+      case 3: return 7;
+      default: return 14;
+    }
+  }
+
+  pagramItemSKH(typeItem) {
+    switch (typeItem) {
+      case 0:
+      case 2: return Util.nextInt(5);
+      case 1:
+      case 3: return Util.nextInt(20, 30);
+      default: return Util.nextInt(3);
+    }
+  }
+
+  randomSKHId(gender) {
+    if (gender == 3) gender = 2;
+    const options = [[128, 129, 127], [130, 131, 132], [133, 135, 134]];
+    let skhId = -1;
+    const rd = Util.nextInt(1, 100);
+    if (rd <= 25) skhId = 0;
+    else if (rd <= 60) skhId = 1;
+    else if (rd <= 100) skhId = 2;
+    return options[gender][skhId];
+  }
+
+  itemSKH(itemId, skhId) {
+    const item = this.createItemSetKichHoat(itemId, 1);
+    if (item != null) {
+      for (const io of this.getListOptionItemShop(itemId)) item.itemOptions.push(new Item.ItemOption(io));
+      item.itemOptions.push(new Item.ItemOption(skhId, 1));
+      item.itemOptions.push(new Item.ItemOption(this.optionIdSKH(skhId), 1));
+      item.itemOptions.push(new Item.ItemOption(30, 1));
+    }
+    return item;
+  }
+
+  doThienSu(itemId, gender) {
+    const dots = this.createItemSetKichHoat(itemId, 1);
+    const ao = [1048, 1049, 1050];
+    const quan = [1051, 1052, 1053];
+    const gang = [1054, 1055, 1056];
+    const giay = [1057, 1058, 1059];
+    const nhan = [1060, 1061, 1062];
+    if (ao.includes(itemId)) {
+      dots.itemOptions.push(new Item.ItemOption(47, Util.highlightsItem(gender == 2, Util.nextInt(1201) + 2800)));
+    }
+    if (Util.isTrue(80, 100)) {
+      if (quan.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(22, Util.highlightsItem(gender == 0, Util.nextInt(11) + 120)));
+      }
+    } else {
+      if (quan.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(22, Util.highlightsItem(gender == 0, Util.nextInt(21) + 130)));
+      }
+    }
+    if (Util.isTrue(80, 100)) {
+      if (gang.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(0, Util.highlightsItem(gender == 2, Util.nextInt(651) + 9350)));
+      }
+    } else {
+      if (gang.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(0, Util.highlightsItem(gender == 2, Util.nextInt(1001) + 10000)));
+      }
+    }
+    if (Util.isTrue(80, 100)) {
+      if (giay.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(23, Util.highlightsItem(gender == 1, Util.nextInt(21) + 90)));
+      }
+    } else {
+      if (giay.includes(itemId)) {
+        dots.itemOptions.push(new Item.ItemOption(23, Util.highlightsItem(gender == 1, Util.nextInt(21) + 110)));
+      }
+    }
+    if (nhan.includes(itemId)) {
+      dots.itemOptions.push(new Item.ItemOption(14, Util.highlightsItem(gender == 1, Util.nextInt(3) + 18)));
+    }
+    dots.itemOptions.push(new Item.ItemOption(21, 120));
+    dots.itemOptions.push(new Item.ItemOption(30, 1));
+    return dots;
+  }
+
+  ratiItemTL(tempId) {
+    const it = this.createItemSetKichHoat(tempId, 1);
+    const ao = [555, 557, 559];
+    const quan = [556, 558, 560];
+    const gang = [562, 564, 566];
+    const giay = [563, 565, 567];
+    const ntl = 561;
+    if (ao.includes(tempId)) {
+      it.itemOptions.push(new Item.ItemOption(47, Util.highlightsItem(it.template.gender == 2, Util.nextInt(501) + 1000)));
+    }
+    if (quan.includes(tempId)) {
+      it.itemOptions.push(new Item.ItemOption(22, Util.highlightsItem(it.template.gender == 0, Util.nextInt(11) + 45)));
+    }
+    if (gang.includes(tempId)) {
+      it.itemOptions.push(new Item.ItemOption(0, Util.highlightsItem(it.template.gender == 2, Util.nextInt(1001) + 3500)));
+    }
+    if (giay.includes(tempId)) {
+      it.itemOptions.push(new Item.ItemOption(23, Util.highlightsItem(it.template.gender == 1, Util.nextInt(11) + 35)));
+    }
+    if (ntl == tempId) {
+      it.itemOptions.push(new Item.ItemOption(14, Util.nextInt(3) + 15));
+    }
+    it.itemOptions.push(new Item.ItemOption(21, 15));
+    return it;
   }
 
   isItemActivation(item) {

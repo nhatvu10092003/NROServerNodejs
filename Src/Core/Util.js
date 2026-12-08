@@ -3,6 +3,9 @@
 // Email: nhatvu10092003@outlook.com
 // Phone: 0348253995
 import crypto from 'node:crypto';
+import { Item } from '../Models/Item/Item.js';
+import { ItemMap } from '../Models/Map/ItemMap.js';
+import { getService } from './registry.js';
 
 
 
@@ -21,6 +24,92 @@ export class Util {
 
   static createIdBossClone(idPlayer) {
     return -idPlayer - 100000000;
+  }
+
+  static highlightsItem(highlights, value) {
+    return highlights ? Math.trunc(value * 1.1) : value;
+  }
+
+  static ratiItem(zone, tempId, quantity, x, y, playerId) {
+    const it = new ItemMap(zone, tempId, quantity, x, y, playerId);
+    const ao = [555, 557, 559];
+    const quan = [556, 558, 560];
+    const gang = [562, 564, 566];
+    const giay = [563, 565, 567];
+    const ntl = 561;
+    if (ao.includes(tempId)) {
+      it.options.add(new Item.ItemOption(47, Util.highlightsItem(it.itemTemplate.gender == 2, Util.nextInt(501) + 1000)));
+    }
+    if (quan.includes(tempId)) {
+      it.options.add(new Item.ItemOption(22, Util.highlightsItem(it.itemTemplate.gender == 0, Util.nextInt(11) + 45)));
+    }
+    if (gang.includes(tempId)) {
+      it.options.add(new Item.ItemOption(0, Util.highlightsItem(it.itemTemplate.gender == 2, Util.nextInt(1001) + 3500)));
+    }
+    if (giay.includes(tempId)) {
+      it.options.add(new Item.ItemOption(23, Util.highlightsItem(it.itemTemplate.gender == 1, Util.nextInt(11) + 35)));
+    }
+    if (ntl == tempId) {
+      it.options.add(new Item.ItemOption(14, Util.nextInt(3) + 15));
+    }
+    it.options.add(new Item.ItemOption(209, 1));
+    it.options.add(new Item.ItemOption(21, 15));
+    return it;
+  }
+
+  static RaitiDoc12(zone, tempId, quantity, x, y, playerId) {
+    const it = new ItemMap(zone, tempId, quantity, x, y, playerId);
+    const ao = [233, 237, 241];
+    const quan = [245, 249, 253];
+    const gang = [257, 261, 265];
+    const giay = [269, 273, 277];
+    const rd12 = 281;
+    if (ao.includes(tempId)) {
+      it.options.add(new Item.ItemOption(47, Util.highlightsItem(it.itemTemplate.gender == 2, Util.nextInt(121) + 350)));
+    }
+    if (quan.includes(tempId)) {
+      it.options.add(new Item.ItemOption(22, Util.highlightsItem(it.itemTemplate.gender == 0, Util.nextInt(5) + 20)));
+    }
+    if (gang.includes(tempId)) {
+      it.options.add(new Item.ItemOption(0, Util.highlightsItem(it.itemTemplate.gender == 2, Util.nextInt(51) + 2200)));
+    }
+    if (giay.includes(tempId)) {
+      it.options.add(new Item.ItemOption(23, Util.highlightsItem(it.itemTemplate.gender == 1, Util.nextInt(4) + 20)));
+    }
+    if (rd12 == tempId) {
+      it.options.add(new Item.ItemOption(14, Util.nextInt(3) + 10));
+    }
+    it.options.add(new Item.ItemOption(209, 1));
+    if (Util.isTrue(70, 100)) {
+      it.options.add(new Item.ItemOption(107, Util.nextInt(1) + 3));
+    } else if (Util.isTrue(4, 100)) {
+      it.options.add(new Item.ItemOption(107, Util.nextInt(3) + 5));
+    } else {
+      it.options.add(new Item.ItemOption(107, Util.nextInt(2) + 3));
+    }
+    return it;
+  }
+
+  static useItem(zone, tempId, quantity, x, y, playerId) {
+    const it = new ItemMap(zone, tempId, quantity, x, zone.map.yPhysicInTop(x, y - 24), playerId);
+    const tanjiro = [1087, 1088, 1091, 1090];
+    if (tanjiro.includes(tempId)) {
+      it.options.add(new Item.ItemOption(77, Util.highlightsItem(it.itemTemplate.gender == 3, Util.nextInt(30) + 1)));
+      it.options.add(new Item.ItemOption(103, Util.highlightsItem(it.itemTemplate.gender == 3, Util.nextInt(30) + 1)));
+      it.options.add(new Item.ItemOption(50, Util.highlightsItem(it.itemTemplate.gender == 3, Util.nextInt(30) + 1)));
+    }
+    it.options.add(new Item.ItemOption(209, 1));
+    it.options.add(new Item.ItemOption(30, 1));
+    return it;
+  }
+
+  static randomBossId() {
+    let bossId = Util.nextInt(10000);
+    const BossManager = getService('BossManager');
+    while (BossManager && BossManager.getBossById && BossManager.getBossById(bossId) != null) {
+      bossId = Util.nextInt(10000);
+    }
+    return bossId;
   }
 
   static contains(arr, key) {

@@ -1,0 +1,68 @@
+[92m[07/12/2026 22:53:35] Config: name=NRO NVStudio port=14445 server=1 maxPlayer=1000 maxPerIp=10 exp=30 db=json[0m
+[92m[07/12/2026 22:53:35] JsonDatabase: da nap 9 bang tu Data/db-store[0m
+[92m[07/12/2026 22:53:35] Database backend: json[0m
+[92m[07/12/2026 22:53:35] Config: name=NRO NVStudio port=14445 server=1 maxPlayer=1000 maxPerIp=10 exp=30 db=json[0m
+[92m[07/12/2026 22:53:35] Load part thành công (2090)
+[0m
+[92m[07/12/2026 22:53:35] Load clan thành công (0), clan next id: 0
+[0m
+[92m[07/12/2026 22:53:35] Load DHVT thành công (1), clan next id: 0
+[0m
+[92m[07/12/2026 22:53:35] Load skill thành công (3)
+[0m
+[92m[07/12/2026 22:53:35] Load head avatar thành công (364)
+[0m
+[92m[07/12/2026 22:53:35] Load flag bag thành công (119)
+[0m
+[92m[07/12/2026 22:53:35] Load intrinsic thành công (27)
+[0m
+[92m[07/12/2026 22:53:35] Load task thành công (33)
+[0m
+[92m[07/12/2026 22:53:35] Load achievement done (16)[0m
+[92m[07/12/2026 22:53:35] Load side task thành công (59)
+[0m
+[92m[07/12/2026 22:53:35] Load map item template thành công (2139)
+[0m
+[92m[07/12/2026 22:53:35] Load map item option template thành công (212)
+[0m
+[92m[07/12/2026 22:53:35] Load shop thành công (28)
+[0m
+[92m[07/12/2026 22:53:35] Load reward lucky round thành công (73)
+[0m
+[92m[07/12/2026 22:53:35] Load reward mob thành công (82)
+[0m
+[92m[07/12/2026 22:53:35] Load notify thành công (1)
+[0m
+[92m[07/12/2026 22:53:35] Load caption thành công (22)
+[0m
+[92m[07/12/2026 22:53:35] Load images by name thành công (57)
+[0m
+[92m[07/12/2026 22:53:35] Load mob template thành công (83)
+[0m
+[92m[07/12/2026 22:53:35] Load npc template thành công (112)
+[0m
+[92m[07/12/2026 22:53:35] Load map template thành công (203)
+[0m
+[92m[07/12/2026 22:53:35] Load radar template thành công (11)
+[0m
+[92m[07/12/2026 22:53:35] Tổng thời gian load database: 117(ms)
+[0m
+[92m[07/12/2026 22:53:35] Init map thành công!
+[0m
+[92m[07/12/2026 22:53:35] Finish load item ky gui [25]![0m
+[92m[07/12/2026 22:53:35] Server NVStudio (Node.js) đang chạy tại port 14445[0m
+Ngọc Rồng Namek 1 Sao[8-5]
+Ngọc Rồng Namek 2 Sao[12-1]
+Ngọc Rồng Namek 3 Sao[32-10]
+Ngọc Rồng Namek 4 Sao[31-6]
+Ngọc Rồng Namek 5 Sao[13-7]
+Ngọc Rồng Namek 6 Sao[9-1]
+Ngọc Rồng Namek 7 Sao[11-7]
+[92m[07/12/2026 22:53:35] ServerManager: khoi dong hoan tat luc 07/12/2026 22:53:35[0m
+[91m[07/12/2026 23:04:30] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m
+[91m[07/12/2026 23:05:39] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m
+[92m[07/12/2026 23:05:44] Tạo player mới thành công![0m
+[91m[07/12/2026 23:05:44] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m
+[91m[07/12/2026 23:07:14] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m
+[91m[07/12/2026 23:23:03] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m
+[91m[07/12/2026 23:36:13] Loi tai DataGame: Cannot read properties of undefined (reading 'name')[0m

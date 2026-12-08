@@ -114,8 +114,16 @@ export class IDMark {
   setIdPlayThachDau(v) { this.idPlayThachDau = v; }
   getGoldThachDau() { return this.goldThachDau; }
   setGoldThachDau(v) { this.goldThachDau = v; }
+  getIdEnemy() { return this.idEnemy; }
+  setIdEnemy(v) { this.idEnemy = v; }
   isHoldBlackBall() { return this.holdBlackBall; }
   setHoldBlackBall(v) { this.holdBlackBall = v; }
+  getTempIdBlackBallHold() { return this.tempIdBlackBallHold; }
+  setTempIdBlackBallHold(v) { this.tempIdBlackBallHold = v; }
+  getLastTimeHoldBlackBall() { return this.lastTimeHoldBlackBall; }
+  setLastTimeHoldBlackBall(v) { this.lastTimeHoldBlackBall = v; }
+  getLastTimeNotifyTimeHoldBlackBall() { return this.lastTimeNotifyTimeHoldBlackBall; }
+  setLastTimeNotifyTimeHoldBlackBall(v) { this.lastTimeNotifyTimeHoldBlackBall = v; }
   isHoldNamecBall() { return this.holdNamecBall; }
   setHoldNamecBall(v) { this.holdNamecBall = v; }
 

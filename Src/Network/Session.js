@@ -7,6 +7,7 @@ import { MessageSendCollect, REQUEST_KEY } from './MessageSendCollect.js';
 import { Logger } from '../Core/Logger.js';
 
 let ID_INIT = 752002;
+const DEBUG_CONNECT = process.env.NRO_DEBUG_CONNECT === '1';
 
 
 
@@ -92,10 +93,22 @@ export class Session {
   _onData(chunk) {
     this.lastTimeReadMessage = Date.now();
     this._recvBuffer = this._recvBuffer.length ? Buffer.concat([this._recvBuffer, chunk]) : chunk;
+    if (DEBUG_CONNECT) {
+      Logger.error(`[connect-debug] recv ip=${this.ip} bytes=${chunk.length} buffered=${this._recvBuffer.length} sentKey=${this.sentKey()} head=${this._recvBuffer.subarray(0, 16).toString('hex')}`);
+    }
     let guard = 0;
     while (this._recvBuffer.length > 0 && guard++ < 1000) {
       const res = this.sendCollect.tryReadMessage(this, this._recvBuffer);
-      if (!res) break;
+      if (!res) {
+        if (DEBUG_CONNECT) {
+          Logger.error(`[connect-debug] incomplete frame ip=${this.ip} buffered=${this._recvBuffer.length} sentKey=${this.sentKey()} head=${this._recvBuffer.subarray(0, 24).toString('hex')}`);
+        }
+        break;
+      }
+      this._recvCount = (this._recvCount || 0) + 1;
+      if (DEBUG_CONNECT) {
+        Logger.error(`[connect-debug] frame ip=${this.ip} cmd=${res.cmd} size=${res.data.length} sentKey=${this.sentKey()} consumed=${res.consumed}`);
+      }
       this._recvBuffer = this._recvBuffer.subarray(res.consumed);
       const msg = new Message(res.cmd, res.data);
       try {
@@ -128,6 +141,9 @@ export class Session {
     if (this._disposed) return;
     this._disposed = true;
     this.connected = false;
+    if (DEBUG_CONNECT) {
+      Logger.error(`[connect-debug] close ip=${this.ip} id=${this.id} frames=${this._recvCount || 0} buffered=${this._recvBuffer.length} hasPlayer=${Boolean(this.player)}`);
+    }
     if (this._disconnectHandler) {
       try { this._disconnectHandler(this); } catch (e) {}
     }

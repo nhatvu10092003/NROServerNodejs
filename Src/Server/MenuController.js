@@ -3,6 +3,8 @@
 // Email: nhatvu10092003@outlook.com
 // Phone: 0348253995
 import { ConstNpc } from '../Consts/ConstNpc.js';
+import { Message } from '../Network/Message.js';
+import { Logger } from '../Core/Logger.js';
 import { getService, registerService } from '../Core/registry.js';
 
 
@@ -63,6 +65,76 @@ export class MenuController {
         break;
       }
     }
+  }
+
+  registerMenuAction(player, menuId, fn) {
+    if (player._menuActions == null) player._menuActions = new Map();
+    player._menuActions.set(menuId, fn);
+  }
+
+  registerTextBoxAction(player, menuId, fn) {
+    if (player._textBoxActions == null) player._textBoxActions = new Map();
+    player._textBoxActions.set(menuId, fn);
+  }
+
+  sendMenuOptions(player, text, options) {
+    if (player == null) return;
+    try {
+      const msg = new Message(27);
+      msg.writer().writeUTF(text);
+      msg.writer().writeByte(options.length);
+      for (const opt of options) {
+        msg.writer().writeUTF(opt.caption);
+        msg.writer().writeShort(opt.menuId);
+        this.registerMenuAction(player, opt.menuId, opt.action);
+      }
+      player.sendMessage(msg);
+      msg.cleanup();
+    } catch (e) {
+      Logger.logException(MenuController, e);
+    }
+  }
+
+  sendTextBox(player, menuId, info, fn) {
+    if (player == null) return;
+    this.registerTextBoxAction(player, menuId, fn);
+    try {
+      const msg = new Message(88);
+      msg.writer().writeUTF(info);
+      msg.writer().writeShort(menuId);
+      player.sendMessage(msg);
+      msg.cleanup();
+    } catch (e) {
+      Logger.logException(MenuController, e);
+    }
+  }
+
+  dispatchMenu(player, menuId) {
+    const Service = getService('Service');
+    try {
+      const fn = player._menuActions ? player._menuActions.get(menuId) : null;
+      if (fn) {
+        fn(player);
+        return;
+      }
+    } catch (e) {
+      Logger.logException(MenuController, e);
+    }
+    if (Service) Service.hideWaitDialog(player);
+  }
+
+  dispatchTextBox(player, menuId, text) {
+    const Service = getService('Service');
+    try {
+      const fn = player._textBoxActions ? player._textBoxActions.get(menuId) : null;
+      if (fn) {
+        fn(player, text);
+        return;
+      }
+    } catch (e) {
+      Logger.logException(MenuController, e);
+    }
+    if (Service) Service.hideWaitDialog(player);
   }
 }
 

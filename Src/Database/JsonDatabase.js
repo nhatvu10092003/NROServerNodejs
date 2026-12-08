@@ -17,6 +17,7 @@ export class JsonDatabase {
     this.dir = path.join(ROOT_DIR, 'Data', 'db-store');
     this.tables = {};
     this._saveTimer = null;
+    this._dirty = new Set();
     this.type = 'json';
   }
 
@@ -44,6 +45,7 @@ export class JsonDatabase {
   }
 
   _scheduleSave(table) {
+    if (table) this._dirty.add(table);
     if (this._saveTimer) return;
     this._saveTimer = setTimeout(() => {
       this._saveTimer = null;
@@ -52,17 +54,35 @@ export class JsonDatabase {
     if (this._saveTimer.unref) this._saveTimer.unref();
   }
 
-  flush() {
-    for (const [table, rows] of Object.entries(this.tables)) {
-      const file = path.join(this.dir, table + '.json');
-      const tmp = file + '.tmp';
-      try {
-        fs.writeFileSync(tmp, JSON.stringify(rows));
-        fs.renameSync(tmp, file);
-      } catch (e) {
-        Logger.error('JsonDatabase ghi ' + table + ' loi: ' + e.message);
-      }
+  _writeTable(table) {
+    const rows = this.tables[table];
+    if (!rows) return true;
+    const file = path.join(this.dir, table + '.json');
+    const tmp = file + '.' + process.pid + '.tmp';
+    try {
+      fs.writeFileSync(tmp, JSON.stringify(rows));
+      fs.renameSync(tmp, file);
+      return true;
+    } catch (e) {
+      Logger.error('JsonDatabase ghi ' + table + ' loi: ' + e.message);
+      return false;
     }
+  }
+
+  flush() {
+    if (this._dirty.size === 0) return;
+    for (const table of [...this._dirty]) {
+      if (this._writeTable(table)) this._dirty.delete(table);
+    }
+  }
+
+  flushAll() {
+    if (this._saveTimer) {
+      clearTimeout(this._saveTimer);
+      this._saveTimer = null;
+    }
+    for (const table of Object.keys(this.tables)) this._writeTable(table);
+    this._dirty.clear();
   }
 
   

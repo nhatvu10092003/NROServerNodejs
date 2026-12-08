@@ -19,7 +19,12 @@ export class AntiLogin {
   }
 
   canLogin() {
-    return true;
+    if (this.wrongLogin < AntiLogin.MAX_WRONG) return true;
+    if (Date.now() - this.lastTimeLogin >= this.timeCanLogin) {
+      this.reset();
+      return true;
+    }
+    return false;
     
     
     

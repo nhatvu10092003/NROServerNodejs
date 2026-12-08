@@ -55,6 +55,10 @@ export class ConstNpc {
   static TO_SU_KAIO = 43;
   static OSIN = 44;
   static KIBIT = 45;
+  static RONG_NAMEC = 101;
+  static NAMI = 106;
+  static CHOPPER = 109;
+  static FRANKY = 110;
   static BABIDAY = 46;
   static GIUMA_DAU_BO = 47;
   static NGO_KHONG = 48;

@@ -120,8 +120,6 @@ export class RewardService {
   }
 
   getBlackBallReward(player, star) {
-    const Service = getService('Service');
-    if (Service) Service.sendThongBao(player, 'Phần thưởng sao đen chưa mở trong bản Node này');
   }
 }
 

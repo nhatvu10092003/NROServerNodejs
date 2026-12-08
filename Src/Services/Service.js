@@ -332,7 +332,7 @@ export class Service {
         const Client = getService('Client');
         if (NpcService) {
           NpcService.createMenuConMeo(player, ConstNpc.MENU_ADMIN, -1,
-            'Ngọc Rồng Toman : ' + (Client ? Client.getPlayers().length : 0) + '\n',
+            'NVStudio : ' + (Client ? Client.getPlayers().length : 0) + '\n',
             ['Ngọc rồng', 'Đệ tử', 'Bảo trì', 'Tìm kiếm\nngười chơi', 'Boss', 'Giftcode', 'Đóng']);
         }
         return;
@@ -489,7 +489,9 @@ export class Service {
     try {
       const msg = this.messageSubCommand(0);
       msg.writer().writeInt(pl.id);
-      msg.writer().writeByte(pl.playerTask.taskMain.id);
+      // Unity 6: taskMain co the null (DB/session moi) -> guard de goi -30 sub 0 khong bi exception
+      const taskMain = pl.playerTask && pl.playerTask.taskMain ? pl.playerTask.taskMain : null;
+      msg.writer().writeByte(taskMain ? taskMain.id : 0);
       msg.writer().writeByte(pl.gender);
       msg.writer().writeShort(pl.head);
       msg.writer().writeUTF(pl.name);

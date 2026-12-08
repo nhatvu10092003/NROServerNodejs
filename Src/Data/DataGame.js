@@ -92,24 +92,24 @@ export class DataGame {
       msg.writer().writeByte(DataGame.vsMap);
       msg.writer().writeByte(TemplateDB.MAP_TEMPLATES.length);
       for (const temp of TemplateDB.MAP_TEMPLATES) {
-        msg.writer().writeUTF(temp.name);
+        msg.writer().writeUTF(temp?.name || '');
       }
       msg.writer().writeByte(TemplateDB.NPC_TEMPLATES.length);
       for (const temp of TemplateDB.NPC_TEMPLATES) {
-        msg.writer().writeUTF(temp.name);
-        msg.writer().writeShort(temp.head);
-        msg.writer().writeShort(temp.body);
-        msg.writer().writeShort(temp.leg);
+        msg.writer().writeUTF(temp?.name || '');
+        msg.writer().writeShort(temp?.head || 0);
+        msg.writer().writeShort(temp?.body || 0);
+        msg.writer().writeShort(temp?.leg || 0);
         msg.writer().writeByte(0);
       }
       msg.writer().writeByte(TemplateDB.MOB_TEMPLATES.length);
       for (const temp of TemplateDB.MOB_TEMPLATES) {
-        msg.writer().writeByte(temp.type);
-        msg.writer().writeUTF(temp.name);
-        msg.writer().writeInt(temp.hp);
-        msg.writer().writeByte(temp.rangeMove);
-        msg.writer().writeByte(temp.speed);
-        msg.writer().writeByte(temp.dartType);
+        msg.writer().writeByte(temp?.type || 0);
+        msg.writer().writeUTF(temp?.name || '');
+        msg.writer().writeInt(temp?.hp || 0);
+        msg.writer().writeByte(temp?.rangeMove || 0);
+        msg.writer().writeByte(temp?.speed || 0);
+        msg.writer().writeByte(temp?.dartType || 0);
       }
       session.sendMessage(msg);
       msg.cleanup();
@@ -238,6 +238,11 @@ export class DataGame {
     let msg;
     try {
       const bg_temp = FileIO.readFile('Data/NVStudio/item_bg_temp/x' + session.zoomLevel + '/' + id + '.png') || Buffer.alloc(0);
+      // Khong gui payload rong: client se tao Image=null -> NullReferenceException trong mGraphics.blend
+      if (bg_temp.length === 0) {
+        Logger.warning?.(`DataGame: thieu anh bg id=${id} zoom=${session.zoomLevel}, bo qua -32`);
+        return;
+      }
       msg = new Message(-32);
       msg.writer().writeShort(id);
       msg.writer().writeInt(bg_temp.length);

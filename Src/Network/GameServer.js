@@ -64,6 +64,9 @@ export class GameServer {
       return;
     }
     this.sessions.add(session);
+    if (process.env.NRO_DEBUG_CONNECT === '1') {
+      Logger.error(`[connect-debug] tcp ip=${session.getIP()} total=${this.sessions.size}`);
+    }
     session.setDisconnectHandler((s) => {
       this.sessions.delete(s);
       if (this.acceptHandler && this.acceptHandler.sessionDisconnect) {

@@ -354,8 +354,12 @@ export class NPoint {
     if (pl.itemTime != null && pl.itemTime.istrbhp) this.hpMax += trunc((this.mpMax * 30) / 100);
   }
 
-  setHp() {
-    if (this.hp > this.hpMax) this.hp = this.hpMax;
+  setHp(hp) {
+    if (hp === undefined) {
+      if (this.hp > this.hpMax) this.hp = this.hpMax;
+      return;
+    }
+    this.hp = hp > this.hpMax ? this.hpMax : trunc(hp);
   }
 
   setMpMax() {
@@ -384,8 +388,12 @@ export class NPoint {
     if (pl.itemTime != null && pl.itemTime.istrbki) this.mpMax += trunc((this.mpMax * 30) / 100);
   }
 
-  setMp() {
-    if (this.mp > this.mpMax) this.mp = this.mpMax;
+  setMp(mp) {
+    if (mp === undefined) {
+      if (this.mp > this.mpMax) this.mp = this.mpMax;
+      return;
+    }
+    this.mp = mp > this.mpMax ? this.mpMax : trunc(mp);
   }
 
   setDame() {
@@ -494,14 +502,6 @@ export class NPoint {
   addMp(mp) {
     this.mp += mp;
     if (this.mp > this.mpMax) this.mp = this.mpMax;
-  }
-
-  setHp(hp) {
-    this.hp = hp > this.hpMax ? this.hpMax : trunc(hp);
-  }
-
-  setMp(mp) {
-    this.mp = mp > this.mpMax ? this.mpMax : trunc(mp);
   }
 
   setIsCrit() {

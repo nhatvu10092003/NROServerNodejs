@@ -98,6 +98,13 @@ export class MapService {
       }
       return player.clan.banDoKhoBau.getMapById(mapId);
     }
+    if (this.isMapKhiGas(mapId)) {
+      if (player.clan == null || player.clan.khigas == null) return null;
+      if (player.zone && this.isMapKhiGas(player.zone.map.mapId)) {
+        for (const mob of player.zone.mobs) if (!mob.isDie()) return null;
+      }
+      return player.clan.khigas.getMapById(mapId);
+    }
     if (zoneId === -1) {
       return this.getZone(mapId);
     }
@@ -231,7 +238,7 @@ export class MapService {
   isMapDoanhTrai(mapId) { return mapId >= 53 && mapId <= 62; }
   isMapHuyDiet(mapId) { return mapId >= 146 && mapId <= 148; }
   isMapBanDoKhoBau(mapId) { return mapId >= 135 && mapId <= 138; }
-  isMapKhiGas(mapId) { return mapId === 149 && mapId === 150 && mapId === 151 && mapId === 152; }
+  isMapKhiGas(mapId) { return mapId >= 149 && mapId <= 152; }
   isMapTuongLai(mapId) {
     return (mapId >= 92 && mapId <= 94) || (mapId >= 96 && mapId <= 100) || mapId === 102 || mapId === 103;
   }

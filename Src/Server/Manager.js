@@ -86,21 +86,14 @@ function parseMaybe(v) {
 }
 
 
-function parseLegacyJsonString(str) {
+export function parseLegacyJsonString(str) {
   if (Array.isArray(str)) return str;
   if (typeof str !== 'string') return [];
   try { return JSON.parse(str); } catch (e) {}
   const hacked = str
     .replaceAll('["[', '[[')
-    .replaceAll(']" ]', ']]')
-    .replaceAll(']" ]', ']]')
-    .replaceAll('"]"]', ']]')
-    .replaceAll('","', ',')
-    .replaceAll('["', '[')
-    .replaceAll('"]', ']')
-    .replaceAll('"{', '{')
-    .replaceAll('}"', '}')
-    .replaceAll('}','},{');
+    .replace(/\]"\]/g, ']]')
+    .replaceAll('","', ',');
   try { return JSON.parse(hacked); } catch (e) { return []; }
 }
 
@@ -808,6 +801,43 @@ export class Manager {
       map.start();
     }
     Logger.success('Init map thành công!\n');
+    this._addChainWaypoints();
+  }
+
+  _addChainWaypoints() {
+    const byId = new Map();
+    for (const m of this.MAPS) {
+      if (m && m.mapId !== undefined) byId.set(m.mapId, m);
+    }
+    const addLink = (fromId, toId, forward) => {
+      const from = byId.get(fromId);
+      const to = byId.get(toId);
+      if (!from || !to) return;
+      if (from.wayPoints.some((w) => w.goMap === toId && !w.isEnter)) return;
+      const wp = new WayPoint();
+      wp.name = to.mapName;
+      if (forward) {
+        wp.minX = Math.max(0, from.mapWidth - 24);
+        wp.maxX = from.mapWidth;
+        wp.goX = 60;
+      } else {
+        wp.minX = 0;
+        wp.maxX = 24;
+        wp.goX = Math.max(0, to.mapWidth - 60);
+      }
+      wp.minY = 0;
+      wp.maxY = from.mapHeight;
+      wp.isEnter = false;
+      wp.isOffline = false;
+      wp.goMap = toId;
+      wp.goY = Math.floor(to.mapHeight * 0.6);
+      from.wayPoints.push(wp);
+    };
+    // Ban Do Kho Bau (135-138) va Doanh Trai (53-62) da co duong di trong du lieu goc
+    // (do thi re nhanh, khong phai tuyen tinh) nen khong them lien ket tu che.
+    // Map 150 (Thanh pho - Khi Gas) trong du lieu goc khong co waypoint ra -> bo sung 2 lien ket.
+    addLink(150, 151, true);
+    addLink(150, 149, false);
   }
 
   readTileIndexTileType(tileTypeFocus) {

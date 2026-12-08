@@ -28,6 +28,7 @@ tương thích giao thức với client hiện tại và dùng bộ dữ liệu 
 - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
 - [Scripts và công cụ](#scripts-và-công-cụ)
 - [Kiểm thử](#kiểm-thử)
+- [Công cụ biên tập bản đồ](#công-cụ-biên-tập-bản-đồ)
 - [Trạng thái phát triển](#trạng-thái-phát-triển)
 - [Tác giả và liên hệ](#tác-giả-và-liên-hệ)
 - [Donate / Ủng hộ](#donate--ủng-hộ)
@@ -314,6 +315,27 @@ npm run test:mysql   # Kiểm tra kết nối MySQL, ping, phiên bản server, 
 - `test:mysql` in thông tin kết nối, kết quả ping, phiên bản MySQL và số dòng của các bảng
   `account`, `player`, `item_template`, `map_template`...; nếu không kết nối được sẽ báo rõ
   mã lỗi (ví dụ `ECONNREFUSED`) kèm hướng dẫn cấu hình.
+
+---
+
+## Công cụ biên tập bản đồ
+
+Bên cạnh máy chủ, NVStudio còn có ứng dụng desktop **NVStudio Map Editor** (Electron)
+nằm ở thư mục `../NVStudioMapEditor` để xem và sửa trực tiếp hai loại file dữ liệu
+bản đồ trong `Data/NVStudio/map/`: vật phẩm nền (`item_bg_map_data/<mapId>`) và
+hiệu ứng bản đồ (`eff_map/<mapId>`), kèm xem trước bằng ảnh PNG thật trong Data
+theo chuẩn hiển thị của Server (lớp Tile/Top/Waypoint/Mob/NPC/BG/Eff), sửa bảng số liệu,
+chỉnh vị trí NPC/quái trên bản đồ, tra cứu và sửa kho vật phẩm (`item_template`) kèm icon thật,
+xem Hex, lưu kèm sao lưu `.bak`, kết nối MySQL để lấy metadata bản đồ từ bảng `map_template`
+và tuỳ chỉnh giao diện của chính editor (theme, màu nhấn, tỷ lệ, bố cục).
+
+```bash
+cd D:\NRO\NVStudioMapEditor
+npm install
+npm start
+```
+
+Chi tiết xem [README của Map Editor](../NVStudioMapEditor/README.md).
 
 ---
 

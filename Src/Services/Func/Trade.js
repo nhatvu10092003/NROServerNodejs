@@ -205,7 +205,7 @@ export class Trade {
         msg.writer().writeByte(this.itemsTrade1.length);
         for (const item of this.itemsTrade1) {
           msg.writer().writeShort(item.template.id);
-          msg.writer().writeInt(item.quantity);
+          msg.writer().writeByte(item.quantity);
           msg.writer().writeByte(item.itemOptions.length);
           for (const io of item.itemOptions) {
             msg.writer().writeByte(io.optionTemplate.id);
@@ -218,7 +218,7 @@ export class Trade {
         msg.writer().writeByte(this.itemsTrade2.length);
         for (const item of this.itemsTrade2) {
           msg.writer().writeShort(item.template.id);
-          msg.writer().writeInt(item.quantity);
+          msg.writer().writeByte(item.quantity);
           msg.writer().writeByte(item.itemOptions.length);
           for (const io of item.itemOptions) {
             msg.writer().writeByte(io.optionTemplate.id);

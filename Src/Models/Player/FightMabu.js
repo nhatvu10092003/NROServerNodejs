@@ -12,6 +12,10 @@ export class FightMabu {
     this.player = player;
   }
 
+  clear() {
+    this.pointMabu = 0;
+  }
+
   changePoint(pointAdd) {
     const MapService = getService('MapService');
     if (this.player.zone && MapService && MapService.isMapMaBu(this.player.zone.map.mapId)) {

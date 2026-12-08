@@ -104,7 +104,6 @@ export class ChatGlobalService {
       msg.writer().writeUTF('|5|' + chat.text);
       msg.writer().writeInt(chat.playerId);
       msg.writer().writeShort(chat.head);
-      msg.writer().writeShort(-1);
       msg.writer().writeShort(chat.body);
       msg.writer().writeShort(chat.bag);
       msg.writer().writeShort(chat.leg);

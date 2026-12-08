@@ -83,6 +83,9 @@ export class GameMap {
       } else if (this.type === ConstMap.MAP_BAN_DO_KHO_BAU) {
         const BanDoKhoBau = getService('BanDoKhoBau');
         if (BanDoKhoBau) BanDoKhoBau.addZone(i, zone);
+      } else if (this.type === ConstMap.MAP_KHI_GAS) {
+        const KhiGas = getService('KhiGas');
+        if (KhiGas) KhiGas.addZone(i, zone);
       }
     }
   }

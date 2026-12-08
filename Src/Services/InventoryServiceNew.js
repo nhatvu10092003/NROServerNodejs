@@ -427,7 +427,10 @@ export class InventoryServiceNew {
       msg.writer().writeByte(0);
       msg.writer().writeByte(player.inventory.itemsBag.length);
       for (const item of player.inventory.itemsBag) {
-        if (!item.isNotNullItem()) continue;
+        if (!item.isNotNullItem()) {
+          msg.writer().writeShort(-1);
+          continue;
+        }
         msg.writer().writeShort(item.template.id);
         msg.writer().writeInt(item.quantity);
         msg.writer().writeUTF(item.getInfo());

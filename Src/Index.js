@@ -26,6 +26,7 @@ import './Services/GiftService.js';
 import './Services/OpenPowerService.js';
 import './Services/SubMenuService.js';
 import './Services/ChatGlobalService.js';
+import './Services/PVPService.js';
 import './Services/FlagBagService.js';
 import './Services/NgocRongNamecService.js';
 import './Services/NapThe.js';
@@ -36,6 +37,18 @@ import './Services/Func/UseItem.js';
 import './Services/Func/CombineServiceNew.js';
 import './Services/Func/EffectMapService.js';
 import './Services/Func/LuckyRound.js';
+import './Services/Func/ChonAiDay.js';
+import './Models/Boss/BossManager.js';
+import './Models/Map/BanDoKhoBau.js';
+import './Models/Map/KhiGas.js';
+import './Models/Map/DoanhTrai.js';
+import './Models/Map/challenge/MartialCongressManager.js';
+import './Services/Func/BanDoKhoBauService.js';
+import './Services/Func/KhiGasService.js';
+import './Services/Func/DoanhTraiService.js';
+import './Services/Func/MartialCongressService.js';
+import './Models/Map/BlackBallWar.js';
+import './Models/Map/MapMaBu.js';
 import './Services/Func/SummonDragon.js';
 import './Services/Func/Input.js';
 import './Services/Func/TransactionService.js';
@@ -67,16 +80,20 @@ async function main() {
   await ServerManager.gI().run();
 }
 
-process.on('SIGINT', async () => {
-  Logger.error('Nhận SIGINT - đang lưu dữ liệu và tắt server...');
-  try { await ServerManager.gI().close(0); } catch (e) {}
-});
-process.on('SIGTERM', async () => {
-  Logger.error('Nhận SIGTERM - đang lưu dữ liệu và tắt server...');
-  try { await ServerManager.gI().close(0); } catch (e) {}
-});
+let closing = false;
+async function shutdown(signal) {
+  if (closing) return;
+  closing = true;
+  Logger.error('Nhận ' + signal + ' - đang lưu dữ liệu và tắt server...');
+  try { await ServerManager.gI().close(0); } catch (e) { Logger.error('Tắt server loi: ' + (e && e.stack ? e.stack : e)); }
+}
+process.on('SIGINT', () => { void shutdown('SIGINT'); });
+process.on('SIGTERM', () => { void shutdown('SIGTERM'); });
 process.on('unhandledRejection', (e) => {
   Logger.error('unhandledRejection: ' + (e && e.stack ? e.stack : e));
+});
+process.on('uncaughtException', (e) => {
+  Logger.error('uncaughtException: ' + (e && e.stack ? e.stack : e));
 });
 
 main().catch((e) => {

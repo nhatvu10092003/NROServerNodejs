@@ -176,6 +176,10 @@ export class Player {
           if (this.newpet != null) this.newpet.update();
           if (this.magicTree != null) this.magicTree.update();
           if (this.itemTime != null) this.itemTime.update();
+          const BlackBallWar = getService('BlackBallWar');
+          if (BlackBallWar && typeof BlackBallWar.update === 'function') BlackBallWar.update(this);
+          const MapMaBu = getService('MapMaBu');
+          if (MapMaBu && typeof MapMaBu.update === 'function') MapMaBu.update(this);
 
           const ChangeMapService = getService('ChangeMapService');
           if (!this.isBoss && ChangeMapService && this.iDMark.isGotoFuture() && Util.canDoWithTime(this.iDMark.getLastTimeGoToFuture(), 6000)) {

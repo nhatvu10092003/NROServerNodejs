@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Message } from '../Src/Network/Message.js';
+import { BinaryReader } from '../Src/Core/BinaryReader.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HOST = process.env.NRO_HOST || '127.0.0.1';
@@ -114,6 +115,10 @@ class TestClient {
 
   _onMessage(cmd, data) {
     this.messages.push({ cmd, data });
+    if (cmd === -26 && data.length >= 2) {
+      const len = data.readUInt16BE(0);
+      console.log('[client] thong bao -26: ' + data.subarray(2, 2 + len).toString('utf8'));
+    }
     if (cmd === -27 && !this.sentKey) {
       
       const len = data[0];
@@ -213,6 +218,73 @@ async function main() {
     throw new Error('Login thieu map info: khong nhan duoc -24');
   }
   console.log('[client] nhan map info (-24)');
+  try {
+    const r = new BinaryReader(mapInfo.data);
+    r.readByte(); r.readByte(); r.readByte(); r.readByte(); r.readByte();
+    r.readUTF();
+    r.readByte(); r.readShort(); r.readShort();
+    const wpCount = r.readByte();
+    const wpNames = [];
+    for (let i = 0; i < wpCount; i++) {
+      r.readShort(); r.readShort(); r.readShort(); r.readShort();
+      r.readBoolean(); r.readBoolean();
+      wpNames.push(r.readUTF());
+    }
+    console.log('[client] waypoint trong map info: ' + wpCount + (wpNames.length ? ' (' + wpNames.join(', ') + ')' : ''));
+  } catch (e) {
+    console.log('[client] khong doc duoc waypoint: ' + e.message);
+  }
+
+  if (process.env.NRO_TEST_WAYPOINT === '1') {
+    const startMapId = mapInfo.data[0] & 0xff;
+    const waitForMapId = async (targetMapId, sinceIndex = 0, timeoutMs = 10000) => {
+      const deadline = Date.now() + timeoutMs;
+      while (Date.now() < deadline) {
+        const found = client.messages.slice(sinceIndex).find((m) => m.cmd === -24 && (m.data[0] & 0xff) === targetMapId);
+        if (found) return found;
+        await client.sleep(150);
+      }
+      return null;
+    };
+    const charMove = (x, y) => {
+      client.send(-7, (m) => {
+        m.writer().writeByte(0);
+        m.writer().writeShort(x);
+        m.writer().writeShort(y);
+      });
+    };
+    if (startMapId !== 5) {
+      throw new Error('Waypoint test can tai khoan o map 5 (Dao Kame), hien tai map ' + startMapId);
+    }
+    console.log('[client] waypoint test: dung o duong dan map 5 -> map 4 (payload rong kieu Extract/Java)');
+    charMove(12, 276);
+    await client.sleep(400);
+    const beforeIdx = client.messages.length;
+    client.send(-23, null);
+    const map4Info = await waitForMapId(4, beforeIdx);
+    if (!map4Info) {
+      throw new Error('Waypoint test that bai: khong nhan duoc map info map 4 sau cmd -23 rong');
+    }
+    console.log('[client] waypoint test: da sang map 4 (Rung xuong) OK');
+    console.log('[client] waypoint test: dung o duong dan map 4 -> map 5 (payload NV mapId=-1)');
+    charMove(1620, 324);
+    await client.sleep(400);
+    const beforeIdx2 = client.messages.length;
+    client.send(-23, (m) => {
+      m.writer().writeByte(-1);
+      m.writer().writeByte(-1);
+      m.writer().writeShort(-1);
+      m.writer().writeShort(-1);
+    });
+    const map5Info = await waitForMapId(5, beforeIdx2);
+    if (!map5Info) {
+      throw new Error('Waypoint test that bai: khong nhan duoc map info map 5 sau cmd -23 NV payload');
+    }
+    console.log('[client] waypoint test: da quay lai map 5 (Dao Kame) OK');
+    console.log('WAYPOINT TEST THANH CONG: map5 <-> map4 qua cmd -23 (ca 2 dang payload)');
+    socket.destroy();
+    process.exit(0);
+  }
 
   await client.sleep(800);
   const cmds = [...new Set(client.messages.map((m) => m.cmd))];

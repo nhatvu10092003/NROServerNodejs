@@ -27,6 +27,7 @@
     "convert-sql": "node Tools/convertSqlToJson.mjs",
     "test": "node --test Test/",
     "test:client": "node Tools/testClient.mjs",
+    "test:create-char": "node Tools/testCreateChar.mjs",
     "test:mysql": "node Tools/checkMysqlConnection.mjs"
   },
   "dependencies": {

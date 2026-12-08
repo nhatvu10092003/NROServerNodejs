@@ -4,6 +4,16 @@
 // Phone: 0348253995
 import { Message } from './Message.js';
 import { REQUEST_KEY } from './MessageSendCollect.js';
+import { DataGame } from '../Data/DataGame.js';
+
+function secondaryEndpoint() {
+  const link = String(DataGame.LINK_IP_PORT || '');
+  const first = link.split(',')[0] || '';
+  const parts = first.split(':');
+  const ip = parts[1] && parts[1].trim() ? parts[1].trim() : '127.0.0.1';
+  const port = parseInt(parts[2], 10);
+  return { ip, port: Number.isFinite(port) && port > 0 ? port : 14445 };
+}
 
 
 
@@ -23,6 +33,10 @@ export class KeyHandler {
       for (let i = 1; i < KEYS.length; i++) {
         msg.writer().writeByte(KEYS[i] ^ KEYS[i - 1]);
       }
+      const secondary = secondaryEndpoint();
+      msg.writer().writeUTF(secondary.ip);
+      msg.writer().writeInt(secondary.port);
+      msg.writer().writeByte(0);
       session.doSendMessage(msg);
       msg.cleanup();
       session.setSentKey(true);

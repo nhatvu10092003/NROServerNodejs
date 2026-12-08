@@ -81,6 +81,8 @@ class ConfigClass {
     this.LINK_IP_PORT = link.length ? link.slice(0, -1) : `${this.NAME}:127.0.0.1:${this.PORT}:0,0,0`;
 
     const d = this.dbProps;
+    // Chon backend DB tu file properties (env NRO_DB_TYPE van co uu tien o duoi)
+    if (d['nvstudio.database.type']) this.DB_TYPE = d['nvstudio.database.type'].toLowerCase();
     if (d['nvstudio.database.host']) this.DB_HOST = d['nvstudio.database.host'];
     if (d['nvstudio.database.port']) this.DB_PORT = parseInt(d['nvstudio.database.port'], 10);
     if (d['nvstudio.database.name']) this.DB_NAME = d['nvstudio.database.name'];
