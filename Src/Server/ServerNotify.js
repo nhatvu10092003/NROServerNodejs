@@ -45,8 +45,9 @@ export class ServerNotify {
         this.sendThongBaoBenDuoi('NVDragonBall xin chúc các bạn chơi game thật vui vẻ!');
         this.lastTimeGK = Date.now();
       }
-      if(Util.canDoWithTime(this.lastTimeGK,25000)) {
+      if(Util.canDoWithTime(this.lastTimeGK,48000)) {
         this.sendThongBaoBenDuoi('Game được xây dựng và Remake bởi Nhật Vũ')
+        this.lastTimeGK = Date.now();
       }
       if (Service) void Service;
     } catch (e) {}

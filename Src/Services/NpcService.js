@@ -34,6 +34,11 @@ export class NpcService {
     this.createMenuConMeo(player, indexMenu, avatar, npcSay, menuSelect);
   }
 
+  createMenu(player, indexMenu, npcTempId, avatar, npcSay, ...menuSelect) {
+    const menus = menuSelect.length === 1 && Array.isArray(menuSelect[0]) ? menuSelect[0] : menuSelect;
+    this._createMenu(player, indexMenu, npcTempId, avatar, npcSay, menus);
+  }
+
   _createMenu(player, indexMenu, npcTempId, avatar, npcSay, menuSelect) {
     if (player == null) return;
     try {

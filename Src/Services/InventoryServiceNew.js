@@ -654,6 +654,10 @@ export class InventoryServiceNew {
     return false;
   }
 
+  isItemIncrementalOption(item) {
+    return this._isItemIncrementalOption(item);
+  }
+
   _isItemIncrementalOption(item) {
     for (const io of item.itemOptions) {
       if (io.optionTemplate.id === 1) return [io.optionTemplate.id, io.param];

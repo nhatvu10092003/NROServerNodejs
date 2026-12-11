@@ -202,6 +202,18 @@ export class Manager {
       NpcFactory.createNpcRongThieng();
     }
     this.initMap();
+    try {
+      const { Referee } = await import('../Models/Player/Referee.js');
+      new Referee().initReferee();
+    } catch (e) {}
+    try {
+      const { Referee1 } = await import('../Models/Player/Referee1.js');
+      new Referee1().initReferee1();
+    } catch (e) {}
+    try {
+      const { DaiHoiVoThuat } = await import('../Models/Matches/DaiHoiVoThuat.js');
+      DaiHoiVoThuat.gI().start();
+    } catch (e) {}
     SkillUtil.init(TemplateDB);
     return this;
   }
@@ -316,6 +328,8 @@ export class Manager {
       if (rows.length) {
         const rs = rows[0];
         const dhvt = {
+          listReg: [],
+          listPlayerWait: [],
           NameCup: rs.cup,
           Time: String(rs.time).split('\n'),
           gem: Number(rs.gem),
@@ -323,6 +337,7 @@ export class Manager {
           min_start: Number(rs.min_start),
           min_start_temp: Number(rs.min_start),
           min_limit: Number(rs.min_limit),
+          round: 1,
         };
         this.LIST_DHVT.push(dhvt);
       }

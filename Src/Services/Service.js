@@ -119,12 +119,24 @@ export class Service {
 
   sendPetFollow(player, smallID) {
     try {
+      // Client chi co <3000 entry trong atlas smallImg (NR_image). Item template mod
+      // co iconID 16156 -> smallID 16155 nam ngoai atlas => pet khong the ve duoc.
+      // Fallback ve avatar pet hop le, goi khung mac dinh (b15=0) de client ve 32x32.
+      let withFrames = true;
+      if (!smallID || smallID < 0 || smallID >= 2997) {
+        smallID = player.pet ? player.pet.getAvatar() : 0;
+        withFrames = false;
+      }
       const msg = new Message(31);
       msg.writer().writeInt(player.id);
       if (smallID === 0) {
         msg.writer().writeByte(0);
-      } else {
+      } else if (withFrames) {
         this._petFollowFrame(msg, smallID);
+      } else {
+        msg.writer().writeByte(1);
+        msg.writer().writeShort(smallID);
+        msg.writer().writeByte(0);
       }
       this.sendMessAllPlayerInMap(player, msg);
       msg.cleanup();
@@ -133,14 +145,43 @@ export class Service {
     }
   }
 
+  activeNamecShenron(pl) {
+    try {
+      const msg = new Message(-83);
+      msg.writer().writeByte(0);
+      msg.writer().writeShort(pl.zone.map.mapId);
+      msg.writer().writeShort(pl.zone.map.bgId);
+      msg.writer().writeByte(pl.zone.zoneId);
+      msg.writer().writeInt(pl.id);
+      msg.writer().writeUTF('');
+      msg.writer().writeShort(pl.location.x);
+      msg.writer().writeShort(pl.location.y);
+      msg.writer().writeByte(1);
+      this.sendMessAllPlayerInMap(pl, msg);
+      msg.cleanup();
+    } catch (e) {}
+  }
+
   sendPetFollowToMe(me, pl) {
     const linhThu = pl.inventory.itemsBody[10];
     if (!linhThu || !linhThu.isNotNullItem()) return;
-    const smallId = linhThu.template.iconID - 1;
+    let smallId = linhThu.template.iconID - 1;
+    let withFrames = true;
+    if (!smallId || smallId < 0 || smallId >= 2997) {
+      smallId = pl.pet ? pl.pet.getAvatar() : 0;
+      withFrames = false;
+    }
+    if (!smallId) return;
     try {
       const msg = new Message(31);
       msg.writer().writeInt(pl.id);
-      this._petFollowFrame(msg, smallId);
+      if (withFrames) {
+        this._petFollowFrame(msg, smallId);
+      } else {
+        msg.writer().writeByte(1);
+        msg.writer().writeShort(smallId);
+        msg.writer().writeByte(0);
+      }
       this.sendMessAllPlayerInMap(pl, msg);
       msg.cleanup();
     } catch (e) {
@@ -319,8 +360,7 @@ export class Service {
         } catch (e) { console.error(e); }
       }
       if (text === 'nrnm') {
-        const Nr = getService('NgocRongNamecService');
-        if (Nr) Nr.activeNamecShenron?.(player);
+        this.activeNamecShenron(player);
       }
       if (text === 'ts') {
         const ServerManager = getService('ServerManager');
@@ -508,8 +548,8 @@ export class Service {
         if (skill.skillId !== -1) msg.writer().writeShort(skill.skillId);
       }
 
-      if (pl.getSession() && pl.getSession().version >= 214) msg.writer().writeLong(pl.inventory.gold);
-      else msg.writer().writeInt(pl.inventory.gold);
+      // Client hien tai luon readInt() cho gold - khong doi sang writeLong theo version
+      msg.writer().writeInt(pl.inventory.gold);
       msg.writer().writeInt(pl.inventory.ruby);
       msg.writer().writeInt(pl.inventory.gem);
 
@@ -706,7 +746,7 @@ export class Service {
         if (ChangeMapService) ChangeMapService.changeMapBySpaceShip(pl, 21 + pl.gender, 0, -1);
       }
       const msg = new Message(-8);
-      msg.writer().writeShort(pl.id);
+      msg.writer().writeInt(pl.id);
       msg.writer().writeByte(0);
       msg.writer().writeShort(pl.location.x);
       msg.writer().writeShort(pl.location.y);
@@ -828,8 +868,8 @@ export class Service {
   sendMoney(pl) {
     try {
       const msg = new Message(6);
-      if (pl.getSession() && pl.getSession().version >= 214) msg.writer().writeLong(pl.inventory.gold);
-      else msg.writer().writeInt(pl.inventory.gold);
+      // Client hien tai luon readInt() cho gold - khong doi sang writeLong theo version
+      msg.writer().writeInt(pl.inventory.gold);
       msg.writer().writeInt(pl.inventory.gem);
       msg.writer().writeInt(pl.inventory.ruby);
       pl.sendMessage(msg);

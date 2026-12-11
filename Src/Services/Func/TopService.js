@@ -19,6 +19,10 @@ export class TopService {
     this.periodMs = periodMs;
   }
 
+  run() {
+    return this.runOnce();
+  }
+
   async runOnce() {
     const Manager = getService('Manager');
     if (!Manager) return;

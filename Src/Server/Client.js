@@ -90,6 +90,7 @@ export class Client {
 
     if (!player.beforeDispose) {
       player.beforeDispose = true;
+      this._removeFromDaiHoi(player);
       player.mapIdBeforeLogout = player.zone ? player.zone.map.mapId : player.mapIdBeforeLogout;
       if (player.idNRNM != -1) {
         const Service = getService('Service');
@@ -162,6 +163,22 @@ export class Client {
 
   getPlayerByUser(userId) {
     return this.players_userId.get(userId) ?? null;
+  }
+
+  _removeFromDaiHoi(player) {
+    try {
+      const DaiHoiVoThuat = getService('DaiHoiVoThuat');
+      const svcCtor = getService('DaiHoiVoThuatService');
+      if (!DaiHoiVoThuat || !svcCtor) return;
+      const Manager = getService('Manager');
+      const dh = DaiHoiVoThuat.getDaiHoiNow ? DaiHoiVoThuat.getDaiHoiNow() : null;
+      const svc = svcCtor.constructor && svcCtor.constructor.gI ? svcCtor.constructor.gI(dh) : svcCtor;
+      if (svc) {
+        if (typeof svc.removePlayerWait === 'function') svc.removePlayerWait(player);
+        if (typeof svc.removePlayer === 'function') svc.removePlayer(player);
+      }
+      void Manager;
+    } catch (e) {}
   }
 
   close() {

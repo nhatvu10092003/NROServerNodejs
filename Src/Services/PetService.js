@@ -157,6 +157,56 @@ export class PetService {
     return this._makePet(player, data, name, power, typePet, gender);
   }
 
+  createNewPet(player, isMabu, isBerus, isPic, gender) {
+    return this._createNewPet(player, isMabu, isBerus, isPic, gender);
+  }
+
+  createNewPetBill(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender) {
+    if (isBill) return this._createNewPetBill(player, gender);
+    if (iszamat) return this._createNewPetzamat(player, gender);
+    if (isWhis) return this._createNewPetWhis(player, gender);
+    if (isGoku) return this._createNewPetGokuvc(player, gender);
+    if (isCumber) return this._createNewPetCumber(player, gender);
+    return this._createNewPet(player, isMabu, isBerus, isPic, gender);
+  }
+
+  createNewPetWhis(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender) {
+    return this.createNewPetBill(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender);
+  }
+
+  createNewPetGokuvc(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender) {
+    return this.createNewPetBill(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender);
+  }
+
+  createNewPetCumber(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender) {
+    return this.createNewPetBill(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender);
+  }
+
+  createNewPetzamat(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender) {
+    return this.createNewPetBill(player, iszamat, isMabu, isBerus, isPic, isBill, isWhis, isGoku, isCumber, gender);
+  }
+
+  Pet2(pl, h, b, l, name) {
+    if (pl.newpet != null) pl.newpet.dispose();
+    pl.newpet = new NewPet(pl, h, b, l, name);
+    pl.newpet.name = name;
+    pl.newpet.gender = pl.gender;
+    pl.newpet.nPoint.tiemNang = 1;
+    pl.newpet.nPoint.power = 1;
+    pl.newpet.nPoint.limitPower = 1;
+    pl.newpet.nPoint.hpg = 500000000;
+    pl.newpet.nPoint.mpg = 500000000;
+    pl.newpet.nPoint.hp = 500000000;
+    pl.newpet.nPoint.mp = 500000000;
+    pl.newpet.nPoint.dameg = 1;
+    pl.newpet.nPoint.defg = 1;
+    pl.newpet.nPoint.critg = 1;
+    pl.newpet.nPoint.stamina = 1;
+    if (typeof pl.newpet.nPoint.setBasePoint === 'function') pl.newpet.nPoint.setBasePoint();
+    if (typeof pl.newpet.nPoint.setFullHpMp === 'function') pl.newpet.nPoint.setFullHpMp();
+    return pl.newpet;
+  }
+
   _createNewPetBill(player, gender) {
     return this._makePet(player, this.getDataPetMabu(), 'uub', 1500000, 4, gender);
   }

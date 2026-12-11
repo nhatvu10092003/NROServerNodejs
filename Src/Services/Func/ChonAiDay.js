@@ -75,6 +75,10 @@ export class ChonAiDay {
     InventoryServiceNew.sendItemBags(pl);
   }
 
+  run() {
+    return this._tick();
+  }
+
   _tick() {
     if (Math.trunc((this.lastTimeEnd - Date.now()) / 1000) > 0) return;
     const winnerNormal = this._pickWinner(this.PlayersNormar, 'goldNormar', this.goldNormar);

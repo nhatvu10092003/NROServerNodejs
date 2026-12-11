@@ -10,6 +10,11 @@ import { Logger } from '../Core/Logger.js';
 
 
 
+// Chi ton tai clan_sv1 / clan_sv2. Nếu Config.SERVER=3+ thi van dung bang 1 thay vi loi SQL.
+function clanTable(server) {
+  return 'clan_sv' + (Number(server) === 2 ? 2 : 1);
+}
+
 export class MysqlDatabase {
   constructor() {
     this.type = 'mysql';
@@ -62,7 +67,14 @@ export class MysqlDatabase {
   }
 
   async getTemplateRows(table) {
-    if (!/^[A-Za-z0-9_]+$/.test(table)) throw new Error('Ten bang khong hop le: ' + table);
+    // Whitelist: chi cac bang template duoc phep doc (tranh doc bang nguoi choi).
+    const ALLOWED = [
+      'part', 'small_version', 'dhvt_template', 'skill_template', 'head_avatar', 'flag_bag',
+      'intrinsic', 'task_main_template', 'task_sub_template', 'achievement', 'side_task_template',
+      'item_template', 'item_option_template', 'caption', 'img_by_name', 'mob_template',
+      'npc_template', 'map_template', 'radar',
+    ];
+    if (!/^[A-Za-z0-9_]+$/.test(table) || !ALLOWED.includes(table)) throw new Error('Ten bang khong hop le: ' + table);
     return this.queryRows('SELECT * FROM `' + table + '`');
   }
 
@@ -147,17 +159,17 @@ export class MysqlDatabase {
   }
 
   async getClanRows(server) {
-    const [rows] = await this.pool.execute('SELECT * FROM clan_sv' + Number(server));
+    const [rows] = await this.pool.execute('SELECT * FROM ' + clanTable(server));
     return rows;
   }
 
   async getMaxClanId(server) {
-    const row = await this._one('SELECT MAX(id) AS m FROM clan_sv' + Number(server));
+    const row = await this._one('SELECT MAX(id) AS m FROM ' + clanTable(server));
     return row && row.m ? Number(row.m) : 0;
   }
 
   async upsertClanRow(server, row) {
-    const table = 'clan_sv' + Number(server);
+    const table = clanTable(server);
     const exists = await this._one(`SELECT id FROM ${table} WHERE id = ?`, [row.id]);
     const cols = Object.keys(row);
     if (exists) {
@@ -170,7 +182,7 @@ export class MysqlDatabase {
   }
 
   async deleteClanRow(server, id) {
-    await this.pool.execute('DELETE FROM clan_sv' + Number(server) + ' WHERE id = ?', [id]);
+    await this.pool.execute('DELETE FROM ' + clanTable(server) + ' WHERE id = ?', [id]);
   }
 
   async getAllKyGuiRows() {
@@ -181,8 +193,8 @@ export class MysqlDatabase {
   async insertKyGuiRow(row) {
     const cols = Object.keys(row).filter((c) => c !== 'id');
     const sql = `INSERT INTO shop_ky_gui (${cols.map((c) => '`' + c + '`').join(',')}) VALUES (${cols.map(() => '?').join(',')})`;
-    const [res] = await this.pool.execute(sql, cols.map((c) => row[c]));
-    row.id = res.insertId;
+    // shop_ky_gui.id khong AUTO_INCREMENT => insertId luon 0, khong gan de tranh ghi sai id
+    await this.pool.execute(sql, cols.map((c) => row[c]));
     return row;
   }
 

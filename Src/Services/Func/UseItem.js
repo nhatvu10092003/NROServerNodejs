@@ -108,6 +108,21 @@ export class UseItem {
     }
   }
 
+  testItem(player, _msg) {
+    const TransactionService = getService('TransactionService');
+    if (TransactionService && player) TransactionService.cancelTrade(player);
+    try {
+      const type = _msg.reader().readByte();
+      const where = _msg.reader().readByte();
+      const index = _msg.reader().readByte();
+      console.log('type: ' + type);
+      console.log('where: ' + where);
+      console.log('index: ' + index);
+    } catch (e) {
+      Logger.logException(UseItem, e);
+    }
+  }
+
   doItem(player, _msg) {
     const TransactionService = getService('TransactionService');
     const Service = getService('Service');

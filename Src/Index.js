@@ -47,6 +47,8 @@ import './Services/Func/BanDoKhoBauService.js';
 import './Services/Func/KhiGasService.js';
 import './Services/Func/DoanhTraiService.js';
 import './Services/Func/MartialCongressService.js';
+import './Models/Matches/DaiHoiVoThuat.js';
+import './Services/Func/DaiHoiVoThuatService.js';
 import './Models/Map/BlackBallWar.js';
 import './Models/Map/MapMaBu.js';
 import './Services/Func/SummonDragon.js';

@@ -76,6 +76,10 @@ export class ChatGlobalService {
     }
   }
 
+  run() {
+    return this._runOnce();
+  }
+
   _runOnce() {
     try {
       if (this.listChatting.length) {

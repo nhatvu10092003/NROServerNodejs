@@ -133,6 +133,16 @@ export class Trade {
     } catch (e) {}
   }
 
+  removeItemTrade2(pl, index) {
+    try {
+      const msg = new Message(-86);
+      msg.writer().writeByte(2);
+      msg.writer().write(index);
+      pl.sendMessage(msg);
+      msg.cleanup();
+    } catch (e) {}
+  }
+
   isItemCannotTran(item) {
     for (const io of item.itemOptions) {
       if (io.optionTemplate.id === 30) return true;

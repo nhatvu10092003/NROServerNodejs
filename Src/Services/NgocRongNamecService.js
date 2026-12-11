@@ -35,6 +35,10 @@ export class NgocRongNamecService {
     if (this._timer.unref) this._timer.unref();
   }
 
+  run() {
+    return this.runOnce();
+  }
+
   runOnce() {
     try {
       if (this.isReinit && this.lastTimeReinit - Date.now() <= 0) {

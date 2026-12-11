@@ -27,6 +27,17 @@ test('BinaryWriter/BinaryReader round-trip (UTF tieng Viet, int, long)', () => {
   assert.equal(r.readLong().toString(), '50010000000');
 });
 
+test('BinaryWriter.writeShort tran vong nhu Java (id 56933 khong nem loi)', () => {
+  const w = new BinaryWriter();
+  w.writeShort(56933);
+  w.writeShort(32767);
+  w.writeShort(-32769);
+  const r = new BinaryReader(w.toBuffer());
+  assert.equal(r.readShort(), (56933 << 16) >> 16);
+  assert.equal(r.readShort(), 32767);
+  assert.equal(r.readShort(), 32767);
+});
+
 test('MessageSendCollect: encode/decode sau key exchange (cmd thuong)', () => {
   const collect = new MessageSendCollect();
   const session = {

@@ -93,8 +93,8 @@ export class PlayerService {
       const Service = getService('Service');
       const msg = Service.messageSubCommand(4);
       try {
-        if (player.getSession() && player.getSession().version >= 214) msg.writer().writeLong(player.inventory.gold);
-        else msg.writer().writeInt(player.inventory.gold);
+        // Client hien tai luon readInt() cho gold - khong doi sang writeLong theo version
+        msg.writer().writeInt(player.inventory.gold);
       } catch (e) {
         msg.writer().writeInt(player.inventory.gold);
       }

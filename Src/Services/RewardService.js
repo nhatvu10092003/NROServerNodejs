@@ -42,6 +42,24 @@ export class RewardService {
     return [];
   }
 
+  initExpiryDateOption(item) {
+  }
+
+  initNotTradeOption(item) {
+    const options = item.options || item.itemOptions;
+    if (!options || !item.itemTemplate) return;
+    switch (item.itemTemplate.id) {
+      case 2009:
+        options.push(new Item.ItemOption(30, 0));
+        break;
+      default:
+        break;
+    }
+  }
+
+  initDepositOption(item) {
+  }
+
   initBaseOptionClothes(tempId, type, list) {
     const byTemp = BASE_OPTION_CLOTHES[type];
     if (!byTemp) return;

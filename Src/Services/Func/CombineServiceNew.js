@@ -569,12 +569,9 @@ export class CombineServiceNew {
         break;
       }
       default: {
-        const Service = getService('Service');
         const npc = this._npc();
         if (npc) {
-          npc.createOtherMenu(player, ConstNpc.IGNORE_MENU, 'Tính năng ghép đồ này chưa được port sang Node.js. Xem PORTING.md.', 'Đóng');
-        } else if (Service) {
-          Service.sendThongBao(player, 'Tính năng ghép đồ này chưa được port sang Node.js.');
+          npc.createOtherMenu(player, ConstNpc.IGNORE_MENU, 'Hãy chọn đúng nguyên liệu để ghép đồ', 'Đóng');
         }
         break;
       }
@@ -1635,6 +1632,214 @@ export class CombineServiceNew {
     item.itemOptions.push(new Item.ItemOption(extraOptionId, 0));
     InventoryServiceNew.addItemBag(player, item);
     InventoryServiceNew.sendItemBags(player);
+  }
+
+  _getTrangBiKichHoat(player, id, isThienSu) {
+    const ItemService = getService('ItemService');
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    if (!ItemService || !InventoryServiceNew) return;
+    const item = ItemService.createNewItem(id, 1);
+    const optionNormal = [[127, 128], [130, 132], [133, 135]];
+    const paramNormal = [[139, 140], [142, 144], [136, 138]];
+    const optionVIP = [[129], [131], [134]];
+    const paramVIP = [[141], [143], [137]];
+    const random = Util.nextInt(0, optionNormal.length - 1);
+    const randomSkh = Util.nextInt(100);
+    const ranges = isThienSu
+      ? { 0: [47, 2000, 2500], 1: [22, 150, 200], 2: [0, 18000, 20000], 3: [23, 150, 200], 4: [14, 20, 25] }
+      : { 0: [47, 1500, 2000], 1: [22, 100, 150], 2: [0, 9000, 11000], 3: [23, 90, 150], 4: [14, 15, 20] };
+    const range = ranges[item.template.type];
+    if (range) {
+      item.itemOptions.push(new Item.ItemOption(range[0], Util.nextInt(range[1], range[2])));
+    }
+    if (randomSkh <= 20) {
+      if (randomSkh <= 5) {
+        item.itemOptions.push(new Item.ItemOption(optionVIP[player.gender][0], 0));
+        item.itemOptions.push(new Item.ItemOption(paramVIP[player.gender][0], 0));
+        item.itemOptions.push(new Item.ItemOption(30, 0));
+      } else {
+        item.itemOptions.push(new Item.ItemOption(optionNormal[player.gender][random], 0));
+        item.itemOptions.push(new Item.ItemOption(paramNormal[player.gender][random], 0));
+        item.itemOptions.push(new Item.ItemOption(30, 0));
+      }
+    }
+    InventoryServiceNew.addItemBag(player, item);
+    InventoryServiceNew.sendItemBags(player);
+  }
+
+  GetTrangBiKichHoathuydiet(player, id) {
+    return this._getTrangBiKichHoat(player, id, false);
+  }
+
+  GetTrangBiKichHoatthiensu(player, id) {
+    return this._getTrangBiKichHoat(player, id, true);
+  }
+
+  doiKiemThan(player) {
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    const ItemService = getService('ItemService');
+    const Service = getService('Service');
+    if (!InventoryServiceNew || !ItemService) return;
+    if (player.combineNew.itemsCombine.length !== 3) return;
+    let keo = null;
+    let luoiKiem = null;
+    let chuoiKiem = null;
+    for (const it of player.combineNew.itemsCombine) {
+      if (it.template.id == 2015) keo = it;
+      else if (it.template.id == 2016) chuoiKiem = it;
+      else if (it.template.id == 2017) luoiKiem = it;
+    }
+    if (keo != null && keo.quantity >= 99 && luoiKiem != null && chuoiKiem != null) {
+      if (InventoryServiceNew.getCountEmptyBag(player) > 0) {
+        this.sendEffectSuccessCombine(player);
+        const item = ItemService.createNewItem(2018, 1);
+        item.itemOptions.push(new Item.ItemOption(50, Util.nextInt(9, 15)));
+        item.itemOptions.push(new Item.ItemOption(77, Util.nextInt(8, 15)));
+        item.itemOptions.push(new Item.ItemOption(103, Util.nextInt(8, 15)));
+        if (Util.isTrue(80, 100)) {
+          item.itemOptions.push(new Item.ItemOption(93, Util.nextInt(1, 15)));
+        }
+        InventoryServiceNew.addItemBag(player, item);
+        InventoryServiceNew.subQuantityItemsBag(player, keo, 99);
+        InventoryServiceNew.subQuantityItemsBag(player, luoiKiem, 1);
+        InventoryServiceNew.subQuantityItemsBag(player, chuoiKiem, 1);
+        InventoryServiceNew.sendItemBags(player);
+        Service?.sendMoney(player);
+        this.reOpenItemCombine(player);
+        player.combineNew.itemsCombine.length = 0;
+      }
+    }
+  }
+
+  doiChuoiKiem(player) {
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    const ItemService = getService('ItemService');
+    if (!InventoryServiceNew || !ItemService) return;
+    if (player.combineNew.itemsCombine.length !== 1) return;
+    const manhNhua = player.combineNew.itemsCombine[0];
+    if (manhNhua.template.id == 2014 && manhNhua.quantity >= 99) {
+      if (InventoryServiceNew.getCountEmptyBag(player) > 0) {
+        this.sendEffectSuccessCombine(player);
+        const item = ItemService.createNewItem(2016, 1);
+        InventoryServiceNew.addItemBag(player, item);
+        InventoryServiceNew.subQuantityItemsBag(player, manhNhua, 99);
+        InventoryServiceNew.sendItemBags(player);
+        this.reOpenItemCombine(player);
+        player.combineNew.itemsCombine.length = 0;
+      }
+    }
+  }
+
+  doiLuoiKiem(player) {
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    const ItemService = getService('ItemService');
+    if (!InventoryServiceNew || !ItemService) return;
+    if (player.combineNew.itemsCombine.length !== 1) return;
+    const manhSat = player.combineNew.itemsCombine[0];
+    if (manhSat.template.id == 2013 && manhSat.quantity >= 99) {
+      if (InventoryServiceNew.getCountEmptyBag(player) > 0) {
+        this.sendEffectSuccessCombine(player);
+        const item = ItemService.createNewItem(2017, 1);
+        InventoryServiceNew.addItemBag(player, item);
+        InventoryServiceNew.subQuantityItemsBag(player, manhSat, 99);
+        InventoryServiceNew.sendItemBags(player);
+        this.reOpenItemCombine(player);
+        player.combineNew.itemsCombine.length = 0;
+      }
+    }
+  }
+
+  doiManhKichHoat(player) {
+    const InventoryServiceNew = getService('InventoryServiceNew');
+    const ItemService = getService('ItemService');
+    const Service = getService('Service');
+    if (!InventoryServiceNew || !ItemService) return;
+    const items = player.combineNew.itemsCombine;
+    if (items.length !== 2 && items.length !== 3) return;
+    let nr1s = null;
+    let doThan = null;
+    let buaBaoVe = null;
+    for (const it of items) {
+      if (it.template.id == 14) nr1s = it;
+      else if (it.template.id == 2010) buaBaoVe = it;
+      else if (it.template.id >= 555 && it.template.id <= 567) doThan = it;
+    }
+    if (nr1s != null && doThan != null) {
+      if (InventoryServiceNew.getCountEmptyBag(player) > 0 && player.inventory.gold >= CombineServiceNew.COST_DOI_MANH_KICH_HOAT) {
+        player.inventory.gold -= CombineServiceNew.COST_DOI_MANH_KICH_HOAT;
+        const tiLe = buaBaoVe != null ? 100 : 50;
+        if (Util.isTrue(tiLe, 100)) {
+          this.sendEffectSuccessCombine(player);
+          const item = ItemService.createNewItem(2009, 1);
+          item.itemOptions.push(new Item.ItemOption(30, 0));
+          InventoryServiceNew.addItemBag(player, item);
+        } else {
+          this.sendEffectFailCombine(player);
+        }
+        InventoryServiceNew.subQuantityItemsBag(player, nr1s, 1);
+        InventoryServiceNew.subQuantityItemsBag(player, doThan, 1);
+        if (buaBaoVe != null) InventoryServiceNew.subQuantityItemsBag(player, buaBaoVe, 1);
+        InventoryServiceNew.sendItemBags(player);
+        Service?.sendMoney(player);
+        this.reOpenItemCombine(player);
+      }
+    } else {
+      const npc = this._npc();
+      if (npc) npc.createOtherMenu(player, ConstNpc.IGNORE_MENU, 'Hãy chọn 1 trang bị thần linh và 1 viên ngọc rồng 1 sao', 'Đóng');
+    }
+  }
+
+  sendEffectCombineDB(player, icon) {
+    try {
+      const msg = new Message(-81);
+      msg.writer().writeByte(CombineServiceNew.COMBINE_DRAGON_BALL);
+      msg.writer().writeShort(icon);
+      player.sendMessage(msg);
+      msg.cleanup();
+    } catch (e) {}
+  }
+
+  isCoupleItemNangCap(item1, item2) {
+    let trangBi = null;
+    let daNangCap = null;
+    if (item1 != null && item1.isNotNullItem && item1.isNotNullItem()) {
+      if (item1.template.type < 5) trangBi = item1;
+      else if (item1.template.type == 14) daNangCap = item1;
+    }
+    if (item2 != null && item2.isNotNullItem && item2.isNotNullItem()) {
+      if (item2.template.type < 5) trangBi = item2;
+      else if (item2.template.type == 14) daNangCap = item2;
+    }
+    return this.isCoupleItemNangCapCheck(trangBi, daNangCap);
+  }
+
+  getNameItemC0(gender, type) {
+    if (gender == 0) {
+      switch (type) {
+        case 0: return 'Áo vải 3 lỗ';
+        case 1: return 'Quần vải đen';
+        case 2: return 'Găng thun đen';
+        case 3: return 'Giầy nhựa';
+        case 4: return 'Rada cấp 1';
+      }
+    } else if (gender == 1) {
+      switch (type) {
+        case 0: return 'Áo sợi len';
+        case 1: return 'Quần sợi len';
+        case 2: return 'Găng sợi len';
+        case 3: return 'Giầy sợi len';
+        case 4: return 'Rada cấp 1';
+      }
+    } else if (gender == 2) {
+      switch (type) {
+        case 0: return 'Áo vải thô';
+        case 1: return 'Quần vải thô';
+        case 2: return 'Găng vải thô';
+        case 3: return 'Giầy vải thô';
+        case 4: return 'Rada cấp 1';
+      }
+    }
+    return '';
   }
 
   khilv2(player, id) {

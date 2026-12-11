@@ -26,7 +26,7 @@ export class BinaryWriter {
 
   writeShort(v) {
     const b = Buffer.allocUnsafe(2);
-    b.writeInt16BE(v, 0);
+    b.writeInt16BE(((Number(v) | 0) << 16) >> 16, 0);
     return this._push(b);
   }
 

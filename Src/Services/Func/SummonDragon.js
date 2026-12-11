@@ -85,6 +85,16 @@ export class SummonDragon {
     this.active = true;
   }
 
+  active() {
+    if (!this.active) {
+      this.active = true;
+      if (!this._timer) {
+        this._timer = setInterval(() => this._update(), 1000);
+        if (this._timer.unref) this._timer.unref();
+      }
+    }
+  }
+
   _update() {
     try {
       if (this.isShenronAppear) {

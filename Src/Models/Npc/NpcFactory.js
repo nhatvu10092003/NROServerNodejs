@@ -46,6 +46,18 @@ export class NpcFactory {
 
   _svc(name) { return getService(name); }
 
+  _daiHoiService() {
+    const svc = this._svc('DaiHoiVoThuatService');
+    const dhNow = this._svc('DaiHoiVoThuat');
+    try {
+      if (svc && svc.constructor && typeof svc.constructor.gI === 'function') {
+        const dh = dhNow && typeof dhNow.getDaiHoiNow === 'function' ? dhNow.getDaiHoiNow() : null;
+        return svc.constructor.gI(dh);
+      }
+    } catch (e) {}
+    return svc;
+  }
+
   _attach(npc, openBaseMenu, confirmMenu) {
     if (openBaseMenu) npc._openBaseMenu = openBaseMenu;
     if (confirmMenu) npc._confirmMenu = confirmMenu;
@@ -503,6 +515,8 @@ export class NpcFactory {
           'Đổi mật khẩu', 'Nhận Ngọc Xanh', 'Nhận Hồng Ngọc', 'Nhận Vàng', 'Nhận Đệ Tử',
           'Kích hoạt\n Tài khoản', 'GiftCode');
       },
+
+      
       (player, select) => {
         if (!npc.canOpenNpc(player)) return;
         const Service = this._svc('Service');
@@ -2139,7 +2153,7 @@ export class NpcFactory {
       (player) => {
         if (!npc.canOpenNpc(player)) return;
         if (npc.mapId == 52) {
-          const svc = this._svc('DaiHoiVoThuatService');
+          const svc = this._daiHoiService();
           const info = svc && typeof svc.Giai === 'function' ? svc.Giai(player) : 'Đại Hội Võ Thuật lần thứ 23 đang diễn ra, hãy nhanh chóng ghi danh tham gia!';
           const canReg = svc && typeof svc.CanReg === 'function' ? svc.CanReg(player) : false;
           npc.createOtherMenu(player, 0, info,
@@ -2166,7 +2180,7 @@ export class NpcFactory {
         const ChangeMapService = this._svc('ChangeMapService');
         const InventoryServiceNew = this._svc('InventoryServiceNew');
         if (npc.mapId == 52) {
-          const svc = this._svc('DaiHoiVoThuatService');
+          const svc = this._daiHoiService();
           switch (select) {
             case 0: {
               const DaiHoiVoThuat = this._svc('DaiHoiVoThuat');

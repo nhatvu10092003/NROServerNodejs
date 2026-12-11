@@ -12,6 +12,11 @@ import { Logger } from '../Core/Logger.js';
 
 
 
+// Chi ton tai clan_sv1 / clan_sv2
+function clanTable(server) {
+  return 'clan_sv' + (Number(server) === 2 ? 2 : 1);
+}
+
 export class JsonDatabase {
   constructor() {
     this.dir = path.join(ROOT_DIR, 'Data', 'db-store');
@@ -180,26 +185,28 @@ export class JsonDatabase {
 
   
   async getClanRows(server) {
-    return [...this.table('clan_sv' + server)];
+    return [...this.table(clanTable(server))];
   }
 
   async getMaxClanId(server) {
-    return this.table('clan_sv' + server).reduce((max, r) => Math.max(max, Number(this._get(r, 'id')) || 0), 0);
+    return this.table(clanTable(server)).reduce((max, r) => Math.max(max, Number(this._get(r, 'id')) || 0), 0);
   }
 
   async upsertClanRow(server, row) {
-    const rows = this.table('clan_sv' + server);
+    const table = clanTable(server);
+    const rows = this.table(table);
     const idx = rows.findIndex((r) => Number(this._get(r, 'id')) === Number(row.id));
     if (idx >= 0) rows[idx] = row;
     else rows.push(row);
-    this._scheduleSave('clan_sv' + server);
+    this._scheduleSave(table);
   }
 
   async deleteClanRow(server, id) {
-    const rows = this.table('clan_sv' + server);
+    const table = clanTable(server);
+    const rows = this.table(table);
     const idx = rows.findIndex((r) => Number(this._get(r, 'id')) === Number(id));
     if (idx >= 0) rows.splice(idx, 1);
-    this._scheduleSave('clan_sv' + server);
+    this._scheduleSave(table);
   }
 
   
